@@ -7,6 +7,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ## [Unreleased]
 
 ### Added
+- Created `WYZANT_TUTORING_OPERATIONS_SEP_2026.md` documenting 20 active student outreach pitch templates, Wyzant profile/top-subject optimization, ASVAB Marine veteran qualification copy, and IB Chemistry organic reaction pathways.
+- Archived raw strategy session export in `docs/Tutoring_Biz_Progress_Sep_2026.pdf`.
 - Compiled print-ready 8.5" x 11" PDF flyer v7 (`CSUN_PHYS_100_Tutoring_Flyer_Keith-v7.pdf`) with `JarHeadTutor.com` apex domain, dynamic QR code, and tear-off contact tabs.
 - Added 3-button sticky action bar (Text, Call, Book) locked to mobile viewports for frictionless one-thumb contact.
 - Added Trust & Clarity reassurance strip highlighting Marine Veteran background, rapid 15–30 min response time, and 100% clarity guarantee.

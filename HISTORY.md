@@ -7,6 +7,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ## [Unreleased]
 
 ### Added
+- Applied the JarHead Tutor navy-and-gold visual brand refresh to `index.html` using `Math_Physics_Logo.webp` (header, footer, favicon, and touch icon) and `Math_Physics_Banner.webp` (clean framed hero banner and OpenGraph/Twitter image) over a subtle off-white graph-paper background.
+- Added dedicated **Subjects Taught** (Physics/AP Physics, Calculus AB/BC, Geometry & Algebra 1/2, Chemistry), equal-weight **Session Options** (Online Live Whiteboard vs. In-Person Northridge/CSUN), and **Credentials & Trust Signals** sections (B.S. in Physics, CA high school teaching experience, U.S. Marine Corps veteran, Northridge/CSUN local neighbor).
 - Created `WYZANT_TUTORING_OPERATIONS_SEP_2026.md` documenting 20 active student outreach pitch templates, Wyzant profile/top-subject optimization, ASVAB Marine veteran qualification copy, and IB Chemistry organic reaction pathways.
 - Archived raw strategy session export in `docs/Tutoring_Biz_Progress_Sep_2026.pdf`.
 - Compiled print-ready 8.5" x 11" PDF flyer v7 (`CSUN_PHYS_100_Tutoring_Flyer_Keith-v7.pdf`) with `JarHeadTutor.com` apex domain, dynamic QR code, and tear-off contact tabs.
@@ -45,6 +47,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Updated flyer collateral (`flyer.html` and `CSUN_PHYS_100_Tutoring_Flyer_Keith-v3.pdf`) to feature `JarHeadTutor.com` in contact banner, QR code, and tear-off tabs.
 
 ### Fixed
+- Updated static and dynamic intake form confirmation messages in `index.html` to cover both online whiteboard sessions and in-person meetups near Northridge/CSUN, removing the misleading "in-person meeting" wording.
+- Prevented default hero availability badge copy from being overwritten on initial page load when no `?school=`/`?campus=` query parameter is supplied.
 - Fixed silent form submission drop-off by replacing dummy endpoint with FormSubmit direct email delivery to Keith, ensuring leads are captured on desktop and mobile.
 - Fixed form reset display state and enabled automatic iOS URL query delimiter adjustment for all static SMS links.
 - Restored dynamic pre-filled SMS text message body on intake form submission with cross-platform iOS and Android delimiter support, and added automatic Messages app launch on mobile devices.

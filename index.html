@@ -3,43 +3,59 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>College Physics Tutoring | CSUN, Pierce, Valley &amp; Online Whiteboard Coaching</title>
-  <meta name="description" content="Calculus-free, step-by-step physics tutoring for CSUN (PHYS 100A/B), Pierce College &amp; LAVC (PHYS 6/7), COC, and UCLA students. WebAssign homework, exam prep, and live Zoom coaching." />
-  
-  <!-- Mobile Browser Styling -->
-  <meta name="theme-color" content="#0f172a" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>JarHead Tutor | Physics, Calculus, Math &amp; Chemistry Tutoring in Northridge, CSUN &amp; Online</title>
+  <meta name="description" content="Immediate Spring Semester tutoring for high school and CSUN/college students in Northridge, Granada Hills, Porter Ranch, and live online via interactive whiteboard. Physics (AP &amp; College), Calculus (AP Calc AB/BC), Geometry, Algebra 1 &amp; 2, and Chemistry." />
 
-  <!-- Inline SVG Atom Favicon -->
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚛️</text></svg>">
+  <!-- Mobile Browser Styling -->
+  <meta name="theme-color" content="#14233C" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+
+  <!-- Brand Emblem Favicon & Touch Icon -->
+  <link rel="icon" type="image/webp" href="./Math_Physics_Logo.webp" />
+  <link rel="apple-touch-icon" href="./Math_Physics_Logo.webp" />
 
   <!-- OpenGraph & Social Share Cards -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://jarheadtutor.com/" />
-  <meta property="og:title" content="College Physics Tutoring | CSUN, Pierce, Valley &amp; Online" />
-  <meta property="og:description" content="Calculus-free, step-by-step coaching for CSUN, Pierce, LAVC, and UCLA physics students. WebAssign homework help, exam prep, and live Zoom coaching." />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="College Physics Tutoring | CSUN, Pierce, Valley &amp; Online" />
-  <meta name="twitter:description" content="Calculus-free, step-by-step coaching for CSUN, Pierce, LAVC, and UCLA physics students. WebAssign homework help, exam prep, and live Zoom coaching." />
-  
+  <meta property="og:title" content="JarHead Tutor | Physics, Calculus, Math &amp; Chemistry Tutoring" />
+  <meta property="og:description" content="Spring Semester tutoring in Northridge, Granada Hills, Porter Ranch, CSUN, and live online whiteboard sessions. B.S. in Physics, CA high school teaching experience, and U.S. Marine Corps veteran." />
+  <meta property="og:image" content="https://jarheadtutor.com/Math_Physics_Banner.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="JarHead Tutor | Physics, Calculus, Math &amp; Chemistry Tutoring" />
+  <meta name="twitter:description" content="Spring Semester tutoring for high school and CSUN/college students in Northridge, Granada Hills, Porter Ranch, and live online via interactive whiteboard." />
+  <meta name="twitter:image" content="https://jarheadtutor.com/Math_Physics_Banner.webp" />
+
   <!-- Modern Typography (Async / Non-render-blocking for instant paint) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'" />
   <noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
   </noscript>
-  
+
   <style>
     :root {
-      --primary: #d11242; /* CSUN crimson accent */
-      --primary-hover: #b00f37;
-      --bg: #0f172a;
-      --card-bg: #ffffff;
-      --text-main: #0f172a;
-      --text-muted: #64748b;
-      --border: #e2e8f0;
+      --navy: #14233C;
+      --navy-deep: #0D182B;
+      --navy-soft: #1E3354;
+      --gold: #D49A2A;
+      --gold-hover: #B8821D;
+      --gold-soft: #FDF6E7;
+      --gold-border: rgba(212, 154, 42, 0.38);
+      --bg-paper: #F7F5F0;
+      --grid-line: rgba(20, 35, 60, 0.055);
+      --card-bg: #FFFFFF;
+      --text-main: #14233C;
+      --text-body: #334155;
+      --text-muted: #5A6B82;
+      --border: #DCE3EC;
+      --success: #0F766E;
+      --success-bg: #ECFDF5;
+      --success-border: #A7F3D0;
+      --shadow-sm: 0 2px 8px rgba(20, 35, 60, 0.06);
+      --shadow-md: 0 12px 28px rgba(20, 35, 60, 0.09);
+      --shadow-lg: 0 18px 36px rgba(20, 35, 60, 0.12);
     }
 
     * {
@@ -48,92 +64,630 @@
       padding: 0;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
-      font-family: 'Inter', system-ui, -apple-system, sans-serif;
-      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-      color: #334155;
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg-paper);
+      background-image:
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+      background-size: 28px 28px;
+      color: var(--text-body);
       min-height: 100vh;
+      line-height: 1.55;
+      overflow-x: hidden;
       display: flex;
       flex-direction: column;
-      align-items: center;
-      padding: 40px 16px;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 2px;
     }
 
     .container {
       width: 100%;
-      max-width: 680px;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header / Navbar */
+    .site-header {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-top: 3px solid var(--gold);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-top: 10px;
+      padding-bottom: 10px;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      min-width: 0;
+    }
+
+    .brand-logo {
+      width: 48px;
+      height: 48px;
+      border-radius: 10px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      padding: 3px;
+      object-fit: contain;
+      flex-shrink: 0;
+      box-shadow: 0 1px 4px rgba(20, 35, 60, 0.08);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .brand-tagline {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      line-height: 1.25;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-shrink: 0;
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .header-nav a {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--navy);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .header-nav a:hover {
+      color: var(--gold-hover);
+    }
+
+    .header-phone {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--navy);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .header-phone:hover {
+      color: var(--gold-hover);
+      text-decoration: underline;
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 9px 16px;
+      background: var(--navy);
+      color: #FFFFFF;
+      font-size: 0.88rem;
+      font-weight: 700;
+      border-radius: 8px;
+      text-decoration: none;
+      border: 1px solid var(--navy);
+      white-space: nowrap;
+      transition: background-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .nav-cta:hover {
+      background: var(--navy-deep);
+    }
+
+    /* Main Content Flow */
+    main {
+      flex: 1;
+      padding: 28px 0 48px;
+    }
+
+    section {
+      margin-bottom: 44px;
+      scroll-margin-top: 84px;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Hero Section */
+    .hero-banner-frame {
+      width: 100%;
+      margin: 0 0 28px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      background: #F5F1E8;
+    }
+
+    .hero-banner-img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      object-position: center center;
+      max-height: 460px;
+    }
+
+    .hero-copy {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto;
     }
 
     .badge-pill {
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 6px;
-      background: rgba(209, 18, 66, 0.15);
-      border: 1px solid rgba(209, 18, 66, 0.4);
-      color: #fda4af;
-      font-size: 0.85rem;
-      font-weight: 600;
+      background: var(--gold-soft);
+      border: 1px solid var(--gold-border);
+      color: #8A5D0B;
+      font-size: 0.8rem;
+      font-weight: 700;
       padding: 6px 14px;
       border-radius: 9999px;
-      margin-bottom: 16px;
-      letter-spacing: 0.5px;
+      margin-bottom: 14px;
+      letter-spacing: 0.03em;
       text-transform: uppercase;
+      max-width: 100%;
     }
 
-    .header-hero {
-      text-align: center;
-      margin-bottom: 32px;
-    }
-
-    .header-hero h1 {
-      font-size: 2.25rem;
+    .hero-copy h1 {
+      font-size: clamp(1.85rem, 4vw, 2.55rem);
       font-weight: 800;
-      color: #f8fafc;
-      line-height: 1.2;
-      margin-bottom: 12px;
-      letter-spacing: -0.5px;
+      color: var(--navy);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      margin-bottom: 14px;
     }
 
-    .header-hero p {
-      font-size: 1.1rem;
-      color: #cbd5e1;
-      max-width: 540px;
+    .hero-copy p {
+      font-size: 1.08rem;
+      color: var(--text-body);
+      max-width: 640px;
+      margin: 0 auto 24px;
+      line-height: 1.6;
+    }
+
+    .hero-ctas {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 10px;
+      font-size: 0.96rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.1s ease, box-shadow 0.15s ease;
+      border: 1.5px solid transparent;
+    }
+
+    .btn:active {
+      transform: scale(0.99);
+    }
+
+    .btn-primary-navy {
+      background: var(--navy);
+      color: #FFFFFF;
+      box-shadow: 0 6px 16px rgba(20, 35, 60, 0.2);
+    }
+
+    .btn-primary-navy:hover {
+      background: var(--navy-deep);
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: var(--navy-deep);
+      box-shadow: 0 6px 16px rgba(212, 154, 42, 0.26);
+    }
+
+    .btn-gold:hover {
+      background: var(--gold-hover);
+      color: #FFFFFF;
+    }
+
+    .btn-outline-navy {
+      background: #FFFFFF;
+      color: var(--navy);
+      border-color: var(--navy);
+    }
+
+    .btn-outline-navy:hover {
+      background: var(--navy);
+      color: #FFFFFF;
+    }
+
+    /* Section Headers */
+    .section-header {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 24px;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold-hover);
+      margin-bottom: 6px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.45rem, 3vw, 1.85rem);
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 8px;
+    }
+
+    .section-header p {
+      font-size: 0.98rem;
+      color: var(--text-muted);
+    }
+
+    /* Subjects Grid (2x2) */
+    .subjects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .subject-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--gold);
+      border-radius: 14px;
+      padding: 22px 24px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .subject-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .subject-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .subject-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 9px;
+      background: var(--gold-soft);
+      border: 1px solid var(--gold-border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+
+    .subject-card h3 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.25;
+    }
+
+    .subject-card p {
+      font-size: 0.93rem;
+      color: var(--text-body);
+      line-height: 1.55;
+    }
+
+    /* Session Options (Equal 50/50) */
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .option-card {
+      background: var(--card-bg);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 26px 26px 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .option-card.online-card {
+      border-top: 4px solid var(--gold);
+    }
+
+    .option-card.inperson-card {
+      border-top: 4px solid var(--navy);
+    }
+
+    .option-badge {
+      display: inline-flex;
+      align-self: flex-start;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 9999px;
+      margin-bottom: 12px;
+    }
+
+    .option-badge.badge-gold {
+      background: var(--gold-soft);
+      color: #8A5D0B;
+      border: 1px solid var(--gold-border);
+    }
+
+    .option-badge.badge-navy {
+      background: rgba(20, 35, 60, 0.08);
+      color: var(--navy);
+      border: 1px solid rgba(20, 35, 60, 0.18);
+    }
+
+    .option-card h3 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .option-card > p {
+      font-size: 0.95rem;
+      color: var(--text-body);
+      margin-bottom: 14px;
+    }
+
+    .option-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: auto;
+    }
+
+    .option-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 0.9rem;
+      color: var(--text-body);
+      font-weight: 500;
+    }
+
+    .option-list li .check {
+      color: var(--gold-hover);
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    /* Credentials Grid */
+    .credentials-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .cred-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .cred-icon {
+      font-size: 1.4rem;
+      line-height: 1;
+    }
+
+    .cred-card h3 {
+      font-size: 0.95rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.25;
+    }
+
+    .cred-card p {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    /* Intake Form Section */
+    .intake-wrapper {
+      max-width: 760px;
       margin: 0 auto;
-      line-height: 1.5;
     }
 
     .card {
       background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--navy);
       border-radius: 16px;
-      box-shadow: 0 20px 25px -5px rgba(0,0,0,0.3), 0 8px 10px -6px rgba(0,0,0,0.2);
+      box-shadow: var(--shadow-lg);
       padding: 32px;
       overflow: hidden;
     }
 
-    .value-props {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
-      margin-bottom: 28px;
-      padding-bottom: 24px;
-      border-bottom: 1px solid var(--border);
+    .card-intro {
+      text-align: center;
+      margin-bottom: 24px;
     }
 
-    .prop-item {
+    .card-intro h2 {
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+
+    .card-intro p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    /* Urgent Direct-Contact Banner */
+    .urgent-contact-box {
+      background: linear-gradient(135deg, var(--gold-soft) 0%, #FFFFFF 100%);
+      border: 1.5px solid var(--gold-border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 24px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(212, 154, 42, 0.10);
+    }
+
+    .urgent-badge {
+      display: inline-block;
+      background: var(--navy);
+      color: #FFFFFF;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 4px 11px;
+      border-radius: 9999px;
+      margin-bottom: 8px;
+    }
+
+    .urgent-text {
+      font-size: 0.94rem;
+      color: var(--navy);
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+
+    .urgent-actions {
       display: flex;
-      align-items: flex-start;
-      gap: 8px;
-      font-size: 0.92rem;
-      color: #1e293b;
-      font-weight: 500;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
     }
 
-    .prop-icon {
-      color: var(--primary);
-      flex-shrink: 0;
-      margin-top: 1px;
+    .urgent-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background-color 0.15s ease, transform 0.1s ease;
     }
 
+    .urgent-btn-sms {
+      background: var(--gold);
+      color: var(--navy-deep);
+      box-shadow: 0 2px 6px rgba(212, 154, 42, 0.25);
+    }
+
+    .urgent-btn-sms:hover {
+      background: var(--gold-hover);
+      color: #FFFFFF;
+    }
+
+    .urgent-btn-call {
+      background: var(--navy);
+      color: #FFFFFF;
+      box-shadow: 0 2px 6px rgba(20, 35, 60, 0.22);
+    }
+
+    .urgent-btn-call:hover {
+      background: var(--navy-deep);
+      color: #FFFFFF;
+    }
+
+    .urgent-btn-email {
+      background: var(--navy-soft);
+      color: #FFFFFF;
+      box-shadow: 0 2px 6px rgba(30, 51, 84, 0.2);
+    }
+
+    .urgent-btn-email:hover {
+      background: var(--navy-deep);
+      color: #FFFFFF;
+    }
+
+    /* Form Controls */
     form {
       display: flex;
       flex-direction: column;
@@ -148,8 +702,8 @@
 
     label {
       font-size: 0.88rem;
-      font-weight: 600;
-      color: #1e293b;
+      font-weight: 700;
+      color: var(--navy);
     }
 
     .row {
@@ -169,28 +723,32 @@
       border-radius: 8px;
       font-size: 0.95rem;
       font-family: inherit;
-      color: #0f172a;
-      transition: all 0.2s ease;
-      background-color: #f8fafc;
+      color: var(--navy);
+      transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+      background-color: #F9FAFB;
     }
 
-    input:focus, select:focus, textarea:focus {
+    input:focus,
+    select:focus,
+    textarea:focus {
       outline: none;
-      border-color: var(--primary);
-      background-color: #ffffff;
-      box-shadow: 0 0 0 3px rgba(209, 18, 66, 0.15);
+      border-color: var(--gold);
+      background-color: #FFFFFF;
+      box-shadow: 0 0 0 3px rgba(212, 154, 42, 0.22);
     }
 
     textarea {
       resize: vertical;
-      min-height: 80px;
+      min-height: 84px;
     }
 
     .contact-legend {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      margin-bottom: 6px;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 4px;
     }
 
     .contact-hint {
@@ -201,66 +759,77 @@
 
     .sub-label {
       font-size: 0.82rem;
-      font-weight: 500;
-      color: #475569;
+      font-weight: 600;
+      color: var(--text-body);
     }
 
     .contact-error {
       font-size: 0.82rem;
-      color: #dc2626;
+      color: #B91C1C;
       font-weight: 600;
       margin-top: 6px;
       display: none;
     }
 
     .input-error {
-      border-color: #dc2626 !important;
-      background-color: #fef2f2 !important;
+      border-color: #DC2626 !important;
+      background-color: #FEF2F2 !important;
     }
 
     .radio-pill-group {
       display: flex;
-      gap: 10px;
+      gap: 8px;
       flex-wrap: wrap;
     }
 
     .radio-pill-group label {
       flex: 1;
-      min-width: 120px;
+      min-width: 96px;
       border: 1.5px solid var(--border);
       border-radius: 8px;
-      padding: 10px;
+      padding: 10px 8px;
       text-align: center;
       cursor: pointer;
-      font-weight: 500;
-      font-size: 0.9rem;
-      background-color: #f8fafc;
-      transition: all 0.15s;
+      font-weight: 600;
+      font-size: 0.88rem;
+      color: var(--navy);
+      background-color: #F9FAFB;
+      transition: all 0.15s ease;
     }
 
     .radio-pill-group input[type="radio"] {
-      display: none;
+      position: absolute;
+      opacity: 0;
+      width: 0;
+      height: 0;
+      pointer-events: none;
+    }
+
+    .radio-pill-group input[type="radio"]:focus-visible + label {
+      outline: 3px solid var(--gold);
+      outline-offset: 2px;
     }
 
     .radio-pill-group input[type="radio"]:checked + label {
-      border-color: var(--primary);
-      background-color: rgba(209, 18, 66, 0.08);
-      color: var(--primary);
+      border-color: var(--navy);
+      background-color: var(--gold-soft);
+      color: var(--navy);
+      box-shadow: inset 0 0 0 1px var(--gold);
       font-weight: 700;
     }
 
     .submit-btn {
-      background-color: var(--primary);
-      color: #ffffff;
+      background-color: var(--navy);
+      color: #FFFFFF;
       border: none;
-      border-radius: 8px;
-      padding: 15px 20px;
-      font-size: 1.05rem;
+      border-radius: 10px;
+      padding: 15px 22px;
+      font-size: 1.04rem;
       font-weight: 700;
       cursor: pointer;
       transition: background-color 0.2s ease, transform 0.1s ease;
-      box-shadow: 0 4px 12px rgba(209, 18, 66, 0.35);
-      margin-top: 8px;
+      box-shadow: 0 6px 16px rgba(20, 35, 60, 0.22);
+      margin-top: 6px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -268,7 +837,7 @@
     }
 
     .submit-btn:hover {
-      background-color: var(--primary-hover);
+      background-color: var(--navy-deep);
     }
 
     .submit-btn:active {
@@ -284,8 +853,8 @@
       display: none;
       width: 18px;
       height: 18px;
-      border: 2px solid rgba(255, 255, 255, 0.3);
-      border-top-color: #ffffff;
+      border: 2px solid rgba(255, 255, 255, 0.35);
+      border-top-color: #FFFFFF;
       border-radius: 50%;
       animation: spin 0.8s linear infinite;
     }
@@ -295,116 +864,198 @@
     }
 
     .direct-contact {
-      margin-top: 24px;
+      margin-top: 22px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
       text-align: center;
-      font-size: 0.9rem;
-      color: #64748b;
+      font-size: 0.89rem;
+      color: var(--text-muted);
+      line-height: 1.7;
     }
 
     .direct-contact a {
-      color: #0f172a;
-      font-weight: 600;
+      color: var(--navy);
+      font-weight: 700;
       text-decoration: none;
+      white-space: nowrap;
     }
 
     .direct-contact a:hover {
       text-decoration: underline;
-      color: var(--primary);
+      color: var(--gold-hover);
     }
 
-    /* Success Card inside the white card */
+    /* Success Card */
     .success-card {
       display: none;
       text-align: center;
-      padding: 16px 8px;
-      animation: fadeIn 0.4s ease-out;
+      padding: 18px 8px;
+      animation: fadeIn 0.35s ease-out;
     }
 
     .success-icon {
-      width: 56px;
-      height: 56px;
-      background: #ecfdf5;
-      color: #10b981;
-      border: 2px solid #a7f3d0;
+      width: 58px;
+      height: 58px;
+      background: var(--success-bg);
+      color: var(--success);
+      border: 2px solid var(--success-border);
       border-radius: 50%;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.75rem;
-      margin: 0 auto 16px auto;
+      font-size: 1.8rem;
+      margin: 0 auto 16px;
       font-weight: 800;
     }
 
-    .success-card h2 {
-      font-size: 1.6rem;
-      color: #0f172a;
+    .success-card h3 {
+      font-size: 1.55rem;
+      color: var(--navy);
       margin-bottom: 10px;
     }
 
     .success-card p {
       font-size: 1rem;
-      color: #475569;
-      line-height: 1.6;
-      max-width: 480px;
-      margin: 0 auto 24px auto;
+      color: var(--text-body);
+      line-height: 1.65;
+      max-width: 520px;
+      margin: 0 auto 24px;
     }
 
     .action-chips {
       display: flex;
-      gap: 12px;
+      gap: 10px;
       justify-content: center;
       flex-wrap: wrap;
-      margin-bottom: 24px;
+      margin-bottom: 20px;
     }
 
     .chip-btn {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      padding: 10px 18px;
-      background: #f1f5f9;
-      border: 1px solid #cbd5e1;
+      gap: 7px;
+      padding: 10px 16px;
+      background: #F1F5F9;
+      border: 1px solid var(--border);
       border-radius: 8px;
-      color: #0f172a;
-      font-weight: 600;
-      font-size: 0.92rem;
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 0.9rem;
       text-decoration: none;
-      transition: all 0.15s ease;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
     }
 
     .chip-btn:hover {
-      background: #e2e8f0;
-      border-color: #94a3b8;
+      background: #E2E8F0;
+      border-color: #94A3B8;
     }
 
     .chip-btn.text-chip {
-      background: #eff6ff;
-      border-color: #bfdbfe;
-      color: #1d4ed8;
+      background: var(--gold-soft);
+      border-color: var(--gold-border);
+      color: var(--navy);
     }
 
     .chip-btn.text-chip:hover {
-      background: #dbeafe;
-      border-color: #93c5fd;
+      background: var(--gold);
+      border-color: var(--gold-hover);
     }
 
     .btn-reset {
       background: none;
       border: none;
-      color: #64748b;
+      color: var(--text-muted);
       font-size: 0.88rem;
+      font-weight: 600;
       cursor: pointer;
       text-decoration: underline;
       padding: 8px 12px;
     }
 
     .btn-reset:hover {
-      color: #0f172a;
+      color: var(--navy);
     }
 
     @keyframes fadeIn {
       from { opacity: 0; transform: translateY(8px); }
       to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--navy);
+      color: #E2E8F0;
+      border-top: 3px solid var(--gold);
+      padding: 28px 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      background: #FFFFFF;
+      padding: 3px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .footer-brand-name {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #FFFFFF;
+      line-height: 1.2;
+    }
+
+    .footer-brand-sub {
+      font-size: 0.82rem;
+      color: #CBD5E1;
+      line-height: 1.35;
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .footer-links a {
+      color: #F8FAFC;
+      text-decoration: none;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold);
+      text-decoration: underline;
+    }
+
+    .footer-note {
+      width: 100%;
+      font-size: 0.78rem;
+      color: #94A3B8;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding-top: 14px;
+      margin-top: 4px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
     }
 
     /* Sticky Mobile Quick-Action Bar */
@@ -414,207 +1065,73 @@
       bottom: 0;
       left: 0;
       right: 0;
-      background: rgba(15, 23, 42, 0.95);
+      background: rgba(20, 35, 60, 0.97);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
-      border-top: 1px solid rgba(255, 255, 255, 0.15);
-      padding: 10px 16px;
+      border-top: 2px solid var(--gold);
+      padding: 10px 14px;
       padding-bottom: max(10px, env(safe-area-inset-bottom));
       z-index: 1000;
-      box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 -4px 16px rgba(13, 24, 43, 0.35);
     }
 
     .mobile-action-inner {
       display: flex;
-      gap: 10px;
+      gap: 8px;
       max-width: 500px;
       margin: 0 auto;
     }
 
     .mobile-action-inner a {
       flex: 1;
-      padding: 12px 6px;
+      padding: 11px 6px;
       border-radius: 8px;
       font-size: 0.88rem;
       font-weight: 700;
       text-align: center;
       text-decoration: none;
-      border: none;
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 5px;
-      transition: all 0.15s ease;
       white-space: nowrap;
     }
 
     .mobile-btn-text {
-      background: #eff6ff;
-      color: #1d4ed8;
-      border: 1px solid #bfdbfe !important;
+      background: #FFFFFF;
+      color: var(--navy);
+      border: 1px solid #CBD5E1;
     }
 
     .mobile-btn-call {
-      background: #1e293b;
-      color: #ffffff;
-      border: 1px solid rgba(255, 255, 255, 0.2) !important;
+      background: var(--navy-soft);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.22);
     }
 
     .mobile-btn-primary {
-      background: var(--primary);
-      color: #ffffff;
-      box-shadow: 0 2px 8px rgba(209, 18, 66, 0.4);
+      background: var(--gold);
+      color: var(--navy-deep);
+      border: 1px solid var(--gold);
     }
 
-    /* Trust & Guarantee Strip */
-    .trust-strip {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-      margin: 18px 0 22px 0;
-      padding: 14px 16px;
-      background: #f8fafc;
-      border: 1px solid #e2e8f0;
-      border-radius: 10px;
-    }
-
-    .trust-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-    }
-
-    .trust-icon {
-      font-size: 1.35rem;
-      flex-shrink: 0;
-      line-height: 1.2;
-    }
-
-    .trust-item strong {
-      display: block;
-      font-size: 0.85rem;
-      color: #0f172a;
-      font-weight: 700;
-      margin-bottom: 2px;
-    }
-
-    .trust-item p {
-      font-size: 0.78rem;
-      color: #64748b;
-      line-height: 1.35;
-      margin: 0;
-    }
-
-    /* Urgent direct-contact banner */
-    .urgent-contact-box {
-      background: linear-gradient(135deg, rgba(209, 18, 66, 0.06) 0%, rgba(255, 255, 255, 0.98) 100%);
-      border: 1.5px solid rgba(209, 18, 66, 0.28);
-      border-radius: 12px;
-      padding: 16px 18px;
-      margin-bottom: 24px;
-      text-align: center;
-      box-shadow: 0 4px 14px rgba(209, 18, 66, 0.08);
-    }
-
-    .urgent-badge {
-      display: inline-block;
-      background: var(--primary);
-      color: #ffffff;
-      font-size: 0.78rem;
-      font-weight: 800;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      padding: 3px 10px;
-      border-radius: 9999px;
-      margin-bottom: 8px;
-    }
-
-    .urgent-text {
-      font-size: 0.95rem;
-      color: #0f172a;
-      font-weight: 600;
-      margin-bottom: 12px;
-    }
-
-    .urgent-actions {
-      display: flex;
-      gap: 10px;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-
-    .urgent-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 10px 18px;
-      border-radius: 8px;
-      font-size: 0.92rem;
-      font-weight: 700;
-      text-decoration: none;
-      transition: all 0.15s ease;
-    }
-
-    .urgent-btn-sms {
-      background: #1d4ed8;
-      color: #ffffff;
-      box-shadow: 0 2px 6px rgba(29, 78, 216, 0.25);
-    }
-
-    .urgent-btn-sms:hover {
-      background: #1e40af;
-      color: #ffffff;
-    }
-
-    .urgent-btn-call {
-      background: #0f172a;
-      color: #ffffff;
-      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.25);
-    }
-
-    .urgent-btn-call:hover {
-      background: #1e293b;
-      color: #ffffff;
-    }
-
-    .urgent-btn-email {
-      background: #047857;
-      color: #ffffff;
-      box-shadow: 0 2px 6px rgba(4, 120, 87, 0.25);
-    }
-
-    .urgent-btn-email:hover {
-      background: #065f46;
-      color: #ffffff;
-    }
-
-    @media (max-width: 600px) {
-      .value-props { grid-template-columns: 1fr; }
-      .row { grid-template-columns: 1fr; }
-      .trust-strip { grid-template-columns: 1fr; gap: 12px; }
-      .card { padding: 24px 18px; }
-      .header-hero h1 { font-size: 1.75rem; }
-      body { padding: 24px 12px 84px 12px; }
-      .mobile-action-bar { display: block; }
-    }
-
-    /* Desktop toast notice when copying number */
+    /* Desktop Toast Notice */
     .toast-notice {
       position: fixed;
       bottom: 28px;
       left: 50%;
       transform: translateX(-50%) translateY(100px);
-      background: #0f172a;
-      color: #ffffff;
+      background: var(--navy);
+      color: #FFFFFF;
       padding: 12px 22px;
       border-radius: 9999px;
-      border: 1px solid rgba(255, 255, 255, 0.2);
+      border: 1px solid var(--gold);
       font-size: 0.9rem;
       font-weight: 600;
-      box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+      box-shadow: 0 10px 25px rgba(13, 24, 43, 0.45);
       z-index: 9999;
       opacity: 0;
-      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.3s ease;
       pointer-events: none;
       white-space: nowrap;
     }
@@ -623,227 +1140,488 @@
       transform: translateX(-50%) translateY(0);
       opacity: 1;
     }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 820px) {
+      .header-nav {
+        display: none;
+      }
+
+      .credentials-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 680px) {
+      .header-phone {
+        display: none;
+      }
+
+      .brand-tagline {
+        display: none;
+      }
+
+      .brand-logo {
+        width: 42px;
+        height: 42px;
+      }
+
+      .brand-name {
+        font-size: 1.05rem;
+      }
+
+      .nav-cta {
+        padding: 8px 13px;
+        font-size: 0.84rem;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 0 14px;
+      }
+
+      main {
+        padding: 18px 0 36px;
+      }
+
+      section {
+        margin-bottom: 34px;
+      }
+
+      .hero-banner-frame {
+        border-radius: 12px;
+        margin-bottom: 20px;
+      }
+
+      .hero-banner-img {
+        max-height: none;
+        aspect-ratio: 16 / 9;
+        object-position: center center;
+      }
+
+      .hero-copy p {
+        font-size: 0.98rem;
+      }
+
+      .hero-ctas {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .hero-ctas .btn {
+        width: 100%;
+      }
+
+      .subjects-grid,
+      .options-grid,
+      .credentials-grid,
+      .row {
+        grid-template-columns: 1fr;
+      }
+
+      .card {
+        padding: 24px 18px;
+      }
+
+      .site-footer {
+        padding: 24px 0 92px;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .mobile-action-bar {
+        display: block;
+      }
+    }
   </style>
 </head>
-<body>
+<body id="top">
 
-  <div class="container">
-    <div class="header-hero">
-      <div id="campusBadge" class="badge-pill">CSUN &amp; San Fernando Valley • Fall &amp; Spring</div>
-      <h1 id="heroTitle">College Physics Tutoring</h1>
-      <p id="heroSubtitle">Calculus-free, step-by-step coaching designed specifically for Biology, Kinesiology, Pre-Health, and STEM majors.</p>
+  <!-- Header / Navbar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="JarHead Tutor Home">
+        <img
+          src="./Math_Physics_Logo.webp"
+          alt="JarHead Tutor navy and gold atom orbit and drafting compass emblem"
+          width="48"
+          height="48"
+          class="brand-logo"
+        />
+        <span class="brand-text">
+          <span class="brand-name">JarHead Tutor</span>
+          <span class="brand-tagline">Math, Physics &amp; Chemistry &bull; Northridge &amp; Online</span>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <nav class="header-nav" aria-label="Primary navigation">
+          <a href="#subjects">Subjects</a>
+          <a href="#session-options">Session Options</a>
+          <a href="#credentials">Credentials</a>
+        </nav>
+        <a href="tel:2135328781" class="header-phone">(213) 532-8781</a>
+        <a href="#intake-section" class="nav-cta">Book a Session</a>
+      </div>
     </div>
+  </header>
 
-    <div class="card">
-      <div class="value-props">
-        <div class="prop-item">
-          <span class="prop-icon">✓</span>
-          <span>In-person on campus (CSUN / SFV) or Online via Live Zoom Whiteboard</span>
-        </div>
-        <div class="prop-item">
-          <span class="prop-icon">✓</span>
-          <span>WebAssign homework &amp; exam problem walk-throughs</span>
-        </div>
-        <div class="prop-item">
-          <span class="prop-icon">✓</span>
-          <span>Concept clarity for lecture and lab physics</span>
-        </div>
-        <div class="prop-item">
-          <span class="prop-icon">✓</span>
-          <span>Individual or 2–3 person group options</span>
-        </div>
-      </div>
+  <main>
+    <div class="container">
 
-      <!-- Trust & Clarity Reassurance Strip -->
-      <div class="trust-strip">
-        <div class="trust-item">
-          <span class="trust-icon">🎖️</span>
-          <div>
-            <strong>Marine Veteran Discipline</strong>
-            <p>Punctual, focused, and patient. No ego or talking down—just direct, step-by-step problem-solving.</p>
+      <!-- Hero Section -->
+      <section class="hero-section" aria-labelledby="heroTitle">
+        <figure class="hero-banner-frame">
+          <img
+            src="./Math_Physics_Banner.webp"
+            alt="JarHead Tutor emblem centered over engineering graph paper with a brass drafting compass and pencil"
+            width="1344"
+            height="756"
+            fetchpriority="high"
+            decoding="async"
+            class="hero-banner-img"
+          />
+        </figure>
+
+        <div class="hero-copy">
+          <div id="campusBadge" class="badge-pill">Spring Semester Open &bull; Northridge, Granada Hills, Porter Ranch &amp; Online</div>
+          <h1 id="heroTitle">Physics, Calculus, Math &amp; Chemistry Tutoring</h1>
+          <p id="heroSubtitle">Immediate Spring Semester availability for high school and CSUN/college students in Northridge, Granada Hills, and Porter Ranch, plus live online sessions via interactive whiteboard.</p>
+
+          <div class="hero-ctas">
+            <a href="#intake-section" class="btn btn-primary-navy">Request a Session &rarr;</a>
+            <a href="sms:2135328781?body=Hi%20Keith%2C%20I'm%20looking%20for%20tutoring%20help." class="btn btn-gold">
+              &#128172; Text (213) 532-8781
+            </a>
+            <a href="tel:2135328781" class="btn btn-outline-navy">
+              &#128222; Call (213) 532-8781
+            </a>
           </div>
         </div>
-        <div class="trust-item">
-          <span class="trust-icon">⚡</span>
-          <div>
-            <strong>Fast 15–30 Min Reply</strong>
-            <p>Keith replies quickly to texts. Urgent upcoming exam &amp; homework help always welcomed.</p>
-          </div>
-        </div>
-        <div class="trust-item">
-          <span class="trust-icon">🛡️</span>
-          <div>
-            <strong>100% Clarity Guarantee</strong>
-            <p>If your first session doesn't bring immediate clarity to your physics coursework, you owe nothing.</p>
-          </div>
-        </div>
-      </div>
+      </section>
 
-      <!-- Direct Urgent Contact Bar for Fast Booking -->
-      <div class="urgent-contact-box">
-        <div class="urgent-badge">⚡ Need Help Right Away?</div>
-        <div class="urgent-text">Stuck on homework or exam coming up? Contact Keith directly for fastest response:</div>
-        <div class="urgent-actions">
-          <a href="sms:2135328781?body=Hi%20Keith%2C%20I'm%20looking%20for%20physics%20tutoring%20help." class="urgent-btn urgent-btn-sms">
-            💬 Text (213) 532-8781
-          </a>
-          <a href="tel:2135328781" class="urgent-btn urgent-btn-call">
-            📞 Call (213) 532-8781
-          </a>
-          <a href="mailto:keith.tibbitts@gmail.com?subject=Physics%20Tutoring%20Inquiry" class="urgent-btn urgent-btn-email">
-            ✉️ Email Keith
-          </a>
-        </div>
-      </div>
-
-      <!-- Instant Delivery Endpoint via FormSubmit -->
-      <form id="tutoringIntakeForm" action="https://formsubmit.co/ajax/keith.tibbitts@gmail.com" method="POST">
-        <input type="hidden" name="_subject" value="⚡ New Physics Tutoring Lead - JarHeadTutor.com" />
-        <input type="hidden" name="_captcha" value="false" />
-        <input type="hidden" name="_template" value="table" />
-        <div class="form-group">
-          <label for="name">Your Name *</label>
-          <input type="text" id="name" name="name" placeholder="First & Last Name" required />
+      <!-- Subjects Taught Section -->
+      <section id="subjects" aria-labelledby="subjectsHeading">
+        <div class="section-header">
+          <span class="section-eyebrow">High School &amp; College Support</span>
+          <h2 id="subjectsHeading">Subjects Taught</h2>
+          <p>Step-by-step problem solving for Honors &amp; AP high school courses and college STEM classes at CSUN, Pierce, LAVC, COC, and UCLA.</p>
         </div>
 
-        <div class="form-group" id="contactGroup">
-          <div class="contact-legend">
-            <label>Contact Info <span style="color: var(--primary);">*</span></label>
-            <span class="contact-hint">Provide cell, email, or both</span>
+        <div class="subjects-grid">
+          <article class="subject-card">
+            <div class="subject-head">
+              <span class="subject-icon" aria-hidden="true">&#9883;&#65039;</span>
+              <h3>Physics (including AP Physics)</h3>
+            </div>
+            <p>AP Physics 1, 2 &amp; C, high school Honors/Regular Physics, and college Physics (CSUN PHYS 100A/B &amp; 220A/B, Pierce/LAVC PHYS 6/7, UCLA PHYS 5A-C). Clear help with WebAssign homework, labs, and exam prep.</p>
+          </article>
+
+          <article class="subject-card">
+            <div class="subject-head">
+              <span class="subject-icon" aria-hidden="true">&#8747;</span>
+              <h3>Calculus (AP Calc AB/BC)</h3>
+            </div>
+            <p>Limits, derivatives, integrals, series, and AP FRQ strategy, plus college Calculus I &amp; II. Turn confusing multi-step problems into repeatable methods you can use confidently on exams.</p>
+          </article>
+
+          <article class="subject-card">
+            <div class="subject-head">
+              <span class="subject-icon" aria-hidden="true">&#128208;</span>
+              <h3>Geometry &amp; Algebra (Algebra 1 &amp; 2)</h3>
+            </div>
+            <p>Proofs, triangles, linear and quadratic equations, functions, factoring, and graphing. Build strong math fundamentals and homework consistency before quizzes and midterms pile up.</p>
+          </article>
+
+          <article class="subject-card">
+            <div class="subject-head">
+              <span class="subject-icon" aria-hidden="true">&#9879;&#65039;</span>
+              <h3>Chemistry</h3>
+            </div>
+            <p>High school Honors/AP Chemistry and introductory college chemistry covering stoichiometry, bonding, reactions, gas laws, thermodynamics, and test readiness.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Session Options Section (Equal Prominence) -->
+      <section id="session-options" aria-labelledby="optionsHeading">
+        <div class="section-header">
+          <span class="section-eyebrow">Flexible Formats</span>
+          <h2 id="optionsHeading">Choose Online or In-Person</h2>
+          <p>Both formats are available all Spring Semester. Pick whichever fits your week best, or switch between them as exams come up.</p>
+        </div>
+
+        <div class="options-grid">
+          <article class="option-card online-card">
+            <span class="option-badge badge-gold">Online &bull; Live Interactive Whiteboard</span>
+            <h3>Online Whiteboard Sessions</h3>
+            <p>Live interactive whiteboard sessions from home (Zoom/Wyzant-style), ideal for busy weeknights and exam crunch prep.</p>
+            <ul class="option-list">
+              <li><span class="check" aria-hidden="true">&#10003;</span><span>Real-time digital whiteboard for step-by-step math, physics, and chemistry work</span></li>
+              <li><span class="check" aria-hidden="true">&#10003;</span><span>Easy screen-sharing for homework portals, WebAssign, and practice exams</span></li>
+              <li><span class="check" aria-hidden="true">&#10003;</span><span>Zero commute, flexible evening scheduling, and saved session notes</span></li>
+            </ul>
+          </article>
+
+          <article class="option-card inperson-card">
+            <span class="option-badge badge-navy">In-Person &bull; Local Neighborhood</span>
+            <h3>Northridge &amp; CSUN Meetups</h3>
+            <p>Local face-to-face sessions around Northridge and CSUN, convenient for students in Granada Hills and Porter Ranch.</p>
+            <ul class="option-list">
+              <li><span class="check" aria-hidden="true">&#10003;</span><span>Meet at the Northridge Branch Library, CSUN campus, or nearby public spots</span></li>
+              <li><span class="check" aria-hidden="true">&#10003;</span><span>Focused 1-on-1 coaching or 2-3 student study group sessions</span></li>
+              <li><span class="check" aria-hidden="true">&#10003;</span><span>Bring notebooks, lab manuals, and review packets for hands-on walkthroughs</span></li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Credentials / Trust Signals Section -->
+      <section id="credentials" aria-labelledby="credentialsHeading">
+        <div class="section-header">
+          <span class="section-eyebrow">Why Families &amp; Students Choose Keith</span>
+          <h2 id="credentialsHeading">Experienced, Local &amp; Straightforward</h2>
+        </div>
+
+        <div class="credentials-grid">
+          <article class="cred-card">
+            <span class="cred-icon" aria-hidden="true">&#127891;</span>
+            <h3>B.S. in Physics</h3>
+            <p>Strong quantitative background across physics, calculus, algebra, geometry, and chemistry.</p>
+          </article>
+
+          <article class="cred-card">
+            <span class="cred-icon" aria-hidden="true">&#128218;</span>
+            <h3>CA High School Teaching Experience</h3>
+            <p>Patient, structured explanations aligned with California high school and college coursework.</p>
+          </article>
+
+          <article class="cred-card">
+            <span class="cred-icon" aria-hidden="true">&#127894;&#65039;</span>
+            <h3>U.S. Marine Corps Veteran</h3>
+            <p>Punctual, calm, and focused. No ego or talking down, just direct step-by-step coaching.</p>
+          </article>
+
+          <article class="cred-card">
+            <span class="cred-icon" aria-hidden="true">&#128205;</span>
+            <h3>Northridge / CSUN Local Neighbor</h3>
+            <p>Right here in the Valley (91325). Fast 15-30 min text replies and a 100% first-session clarity guarantee.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Intake Form Section -->
+      <section id="intake-section" class="intake-wrapper" aria-labelledby="intakeHeading">
+        <div class="card">
+          <div class="card-intro">
+            <h2 id="intakeHeading">Request a Tutoring Session</h2>
+            <p>Share your subject, goals, and preferred format. I will follow up quickly with available times.</p>
           </div>
-          <div class="row">
+
+          <!-- Direct Urgent Contact Bar for Fast Booking -->
+          <div class="urgent-contact-box">
+            <div class="urgent-badge">&#9889; Need Help Right Away?</div>
+            <div class="urgent-text">Stuck on homework or have an exam coming up? Reach Keith directly for the fastest response:</div>
+            <div class="urgent-actions">
+              <a href="sms:2135328781?body=Hi%20Keith%2C%20I'm%20looking%20for%20tutoring%20help." class="urgent-btn urgent-btn-sms">
+                &#128172; Text (213) 532-8781
+              </a>
+              <a href="tel:2135328781" class="urgent-btn urgent-btn-call">
+                &#128222; Call (213) 532-8781
+              </a>
+              <a href="mailto:keith.tibbitts@gmail.com?subject=Tutoring%20Inquiry" class="urgent-btn urgent-btn-email">
+                &#9993;&#65039; Email Keith
+              </a>
+            </div>
+          </div>
+
+          <!-- Instant Delivery Endpoint via FormSubmit -->
+          <form id="tutoringIntakeForm" action="https://formsubmit.co/ajax/keith.tibbitts@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New Tutoring Lead - JarHeadTutor.com" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+
             <div class="form-group">
-              <label for="phone" class="sub-label">Phone / Cell (for quick text)</label>
-              <input type="tel" id="phone" name="phone" placeholder="(818) 555-0123" />
+              <label for="name">Your Name *</label>
+              <input type="text" id="name" name="name" placeholder="First &amp; Last Name" required />
             </div>
+
+            <div class="form-group" id="contactGroup">
+              <div class="contact-legend">
+                <label for="phone">Contact Info <span style="color: var(--gold-hover);">*</span></label>
+                <span class="contact-hint">Provide cell, email, or both</span>
+              </div>
+              <div class="row">
+                <div class="form-group">
+                  <label for="phone" class="sub-label">Phone / Cell (for quick text)</label>
+                  <input type="tel" id="phone" name="phone" placeholder="(818) 555-0123" />
+                </div>
+                <div class="form-group">
+                  <label for="email" class="sub-label">Email</label>
+                  <input type="email" id="email" name="email" placeholder="you@example.com" />
+                </div>
+              </div>
+              <div id="contactError" class="contact-error">Please provide either a phone number or an email address so Keith can reach you.</div>
+            </div>
+
+            <div class="row">
+              <div class="form-group">
+                <label for="campus">School / Campus *</label>
+                <select id="campus" name="campus" required>
+                  <option value="General" selected>Northridge / High School / CSUN / Online</option>
+                  <option value="HighSchool">High School (Northridge / Granada Hills / Porter Ranch)</option>
+                  <option value="CSUN">CSUN (Cal State Northridge)</option>
+                  <option value="Pierce">Pierce College (Woodland Hills)</option>
+                  <option value="LAVC">LA Valley College (Valley Glen)</option>
+                  <option value="LAMC">LA Mission College (Sylmar)</option>
+                  <option value="COC">College of the Canyons (Santa Clarita)</option>
+                  <option value="UCLA">UCLA</option>
+                  <option value="Moorpark">Moorpark College</option>
+                  <option value="Other">Other College / High School</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="course">Subject / Class *</label>
+                <select id="course" name="course" required>
+                  <option value="" disabled selected>Select Subject or Course...</option>
+                  <option value="AP Physics (1, 2, or C)">AP Physics (1, 2, or C)</option>
+                  <option value="High School Physics">High School Physics (Honors / Regular)</option>
+                  <option value="CSUN PHYS 100A / 100B">CSUN PHYS 100A / 100B (Lecture or Lab)</option>
+                  <option value="College Physics">College Physics (Algebra or Calculus-based)</option>
+                  <option value="AP Calculus AB / BC">AP Calculus AB / BC</option>
+                  <option value="College Calculus I / II">College Calculus I / II</option>
+                  <option value="Geometry">Geometry</option>
+                  <option value="Algebra 1 / Algebra 2">Algebra 1 / Algebra 2</option>
+                  <option value="Chemistry / AP Chemistry">Chemistry / AP Chemistry</option>
+                  <option value="Other Math or Science Course">Other Math or Science Course</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="form-group">
+                <label for="professor">Teacher / Professor (optional)</label>
+                <input type="text" id="professor" name="professor" list="instructorList" placeholder="e.g. Teacher or Professor Name" />
+                <datalist id="instructorList"></datalist>
+              </div>
+              <div class="form-group">
+                <label>Session Format</label>
+                <div class="radio-pill-group">
+                  <input type="radio" name="format" id="fmt_flex" value="Flexible / Either" checked />
+                  <label for="fmt_flex">Flexible</label>
+
+                  <input type="radio" name="format" id="fmt_online" value="Online (Zoom Whiteboard)" />
+                  <label for="fmt_online">Online Zoom</label>
+
+                  <input type="radio" name="format" id="fmt_inperson" value="In-Person (Northridge / CSUN)" />
+                  <label for="fmt_inperson">In-Person</label>
+                </div>
+              </div>
+            </div>
+
             <div class="form-group">
-              <label for="email" class="sub-label">Email</label>
-              <input type="email" id="email" name="email" placeholder="you@my.csun.edu" />
+              <label>What help do you need most?</label>
+              <div class="radio-pill-group">
+                <input type="radio" name="focus_area" id="f_exam" value="Upcoming Exam" checked />
+                <label for="f_exam">Upcoming Exam</label>
+
+                <input type="radio" name="focus_area" id="f_hw" value="Homework / WebAssign" />
+                <label for="f_hw">Homework / Math</label>
+
+                <input type="radio" name="focus_area" id="f_weekly" value="Weekly Accountability" />
+                <label for="f_weekly">Weekly Regular</label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="notes">Notes or specific topics you're stuck on (optional)</label>
+              <textarea id="notes" name="notes" placeholder="e.g., Kinematics vectors, derivatives, geometry proofs, stoichiometry, or prepping for Midterm 1..."></textarea>
+            </div>
+
+            <button type="submit" id="submitBtn" class="submit-btn">
+              <span class="spinner" id="btnSpinner"></span>
+              <span id="btnText">Request Tutoring Session &rarr;</span>
+            </button>
+          </form>
+
+          <!-- Success Card (shown upon submission) -->
+          <div id="successCard" class="success-card" role="status" aria-live="polite">
+            <div class="success-icon" aria-hidden="true">&#10003;</div>
+            <h3>Request Received!</h3>
+            <p id="successMessageText">Thanks, <strong id="tuteeNameDisplay" style="color: var(--navy);"></strong>! I'll follow up shortly to confirm your student's subject, goals, and whether you prefer an online whiteboard session or an in-person meetup near Northridge/CSUN.</p>
+            <div class="action-chips">
+              <a id="directTextLink" href="sms:2135328781" class="chip-btn text-chip">
+                &#128172; Text Keith Directly
+              </a>
+              <a href="tel:2135328781" class="chip-btn">
+                &#128222; Call (213) 532-8781
+              </a>
+              <a id="directEmailLink" href="mailto:keith.tibbitts@gmail.com?subject=Tutoring%20Request" class="chip-btn">
+                &#9993;&#65039; Email Keith
+              </a>
+            </div>
+            <div>
+              <button type="button" id="resetBtn" class="btn-reset">Submit Another Request</button>
             </div>
           </div>
-          <div id="contactError" class="contact-error">Please provide either a phone number or an email address so Keith can reach you.</div>
-        </div>
 
-        <div class="row">
-          <div class="form-group">
-            <label for="campus">Your College / Campus *</label>
-            <select id="campus" name="campus" required>
-              <option value="CSUN" selected>CSUN (Cal State Northridge)</option>
-              <option value="Pierce">Pierce College (Woodland Hills)</option>
-              <option value="LAVC">LA Valley College (Valley Glen)</option>
-              <option value="LAMC">LA Mission College (Sylmar)</option>
-              <option value="COC">College of the Canyons (Santa Clarita)</option>
-              <option value="UCLA">UCLA</option>
-              <option value="Moorpark">Moorpark College</option>
-              <option value="Other">Other College / High School</option>
-            </select>
-          </div>
-          <div class="form-group">
-            <label for="course">Which class are you taking? *</label>
-            <select id="course" name="course" required>
-              <option value="" disabled selected>Select Course...</option>
-              <option value="PHYS 100A">PHYS 100A (Lecture)</option>
-              <option value="PHYS 100AL">PHYS 100AL (Lab)</option>
-              <option value="PHYS 100A + 100AL">Both PHYS 100A & 100AL</option>
-              <option value="PHYS 100B">PHYS 100B (Lecture)</option>
-              <option value="PHYS 100BL">PHYS 100BL (Lab)</option>
-              <option value="PHYS 100B + 100BL">Both PHYS 100B & 100BL</option>
-              <option value="PHYS 220A/B">PHYS 220A / 220B (Calculus-based)</option>
-              <option value="Other">Other CSUN Course</option>
-            </select>
+          <div class="direct-contact">
+            Prefer to text or call?
+            <a href="sms:2135328781" class="text-link">&#128172; Text Keith at (213) 532-8781</a> &bull;
+            <a href="tel:2135328781">&#128222; Call (213) 532-8781</a> &bull;
+            <a href="mailto:keith.tibbitts@gmail.com">&#9993;&#65039; Email Keith</a>
           </div>
         </div>
+      </section>
 
-        <div class="row">
-          <div class="form-group">
-            <label for="professor">Instructor / Professor</label>
-            <input type="text" id="professor" name="professor" list="instructorList" placeholder="e.g. Gao Li, Greens Damaston, Collins" />
-            <datalist id="instructorList">
-              <option value="Gao Li"></option>
-              <option value="Greens Damaston"></option>
-              <option value="Collins"></option>
-              <option value="Sethi"></option>
-              <option value="Sayre"></option>
-            </datalist>
-          </div>
-          <div class="form-group">
-            <label>Session Format</label>
-            <div class="radio-pill-group">
-              <input type="radio" name="format" id="fmt_flex" value="Flexible / Either" checked />
-              <label for="fmt_flex" style="min-width: 80px;">Flexible</label>
+    </div>
+  </main>
 
-              <input type="radio" name="format" id="fmt_online" value="Online (Zoom Whiteboard)" />
-              <label for="fmt_online" style="min-width: 80px;">Online Zoom</label>
-
-              <input type="radio" name="format" id="fmt_inperson" value="In-Person (Campus/SFV)" />
-              <label for="fmt_inperson" style="min-width: 80px;">In-Person</label>
-            </div>
-          </div>
-        </div>
-
-        <div class="form-group">
-          <label>What help do you need most?</label>
-          <div class="radio-pill-group">
-            <input type="radio" name="focus_area" id="f_exam" value="Upcoming Exam" checked />
-            <label for="f_exam">Upcoming Exam</label>
-
-            <input type="radio" name="focus_area" id="f_hw" value="Homework / WebAssign" />
-            <label for="f_hw">Homework / Math</label>
-
-            <input type="radio" name="focus_area" id="f_weekly" value="Weekly Accountability" />
-            <label for="f_weekly">Weekly Regular</label>
-          </div>
-        </div>
-
-        <div class="form-group">
-          <label for="notes">Notes or specific topics you're stuck on (optional)</label>
-          <textarea id="notes" name="notes" placeholder="e.g., Kinematics vectors, free body diagrams, or preparing for Midterm 1..."></textarea>
-        </div>
-
-        <button type="submit" id="submitBtn" class="submit-btn">
-          <span class="spinner" id="btnSpinner"></span>
-          <span id="btnText">Request Tutoring Session →</span>
-        </button>
-      </form>
-
-      <!-- Success Card (shown upon submission) -->
-      <div id="successCard" class="success-card">
-        <div class="success-icon">✓</div>
-        <h2>Request Received!</h2>
-        <p id="successMessageText">Thanks, <strong id="tuteeNameDisplay" style="color: #0f172a;"></strong>! Keith will reach out shortly to coordinate an in-person meeting that fits your schedule.</p>
-        <div class="action-chips">
-          <a id="directTextLink" href="sms:2135328781" class="chip-btn text-chip">
-            💬 Text Keith Directly
-          </a>
-          <a href="tel:2135328781" class="chip-btn">
-            📞 Call (213) 532-8781
-          </a>
-          <a id="directEmailLink" href="mailto:keith.tibbitts@gmail.com?subject=Physics%20Tutoring%20Request" class="chip-btn">
-            ✉️ Email Keith
-          </a>
-        </div>
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img
+          src="./Math_Physics_Logo.webp"
+          alt="JarHead Tutor emblem"
+          width="40"
+          height="40"
+          class="footer-logo"
+        />
         <div>
-          <button type="button" id="resetBtn" class="btn-reset">Submit Another Request</button>
+          <div class="footer-brand-name">JarHead Tutor</div>
+          <div class="footer-brand-sub">Northridge, Granada Hills, Porter Ranch, CSUN &amp; Live Online Whiteboard</div>
         </div>
       </div>
 
-      <div class="direct-contact">
-        Prefer to text or call? <a href="sms:2135328781" class="text-link">💬 Text Keith at (213) 532-8781</a> &bull; <a href="tel:2135328781">📞 Call (213) 532-8781</a> &bull; <a href="mailto:keith.tibbitts@gmail.com">✉️ Email Keith</a>
+      <div class="footer-links">
+        <a href="sms:2135328781">Text (213) 532-8781</a>
+        <a href="tel:2135328781">Call (213) 532-8781</a>
+        <a href="mailto:keith.tibbitts@gmail.com">keith.tibbitts@gmail.com</a>
+      </div>
+
+      <div class="footer-note">
+        <span>Physics (AP &amp; College) &bull; Calculus (AB/BC) &bull; Geometry &amp; Algebra 1/2 &bull; Chemistry</span>
+        <span>&copy; 2026 JarHead Tutor</span>
       </div>
     </div>
-  </div>
+  </footer>
 
   <!-- Sticky Mobile Quick-Action Bar -->
   <div class="mobile-action-bar">
     <div class="mobile-action-inner">
-      <a id="mobileTextBtn" href="sms:2135328781?body=Hi%20Keith%2C%20I'm%20looking%20for%20physics%20tutoring%20help." class="mobile-btn-text">
-        💬 Text
+      <a id="mobileTextBtn" href="sms:2135328781?body=Hi%20Keith%2C%20I'm%20looking%20for%20tutoring%20help." class="mobile-btn-text">
+        &#128172; Text
       </a>
       <a href="tel:2135328781" class="mobile-btn-call">
-        📞 Call
+        &#128222; Call
       </a>
-      <a href="#tutoringIntakeForm" class="mobile-btn-primary" id="mobileRequestBtn">
-        📝 Book
+      <a href="#intake-section" class="mobile-btn-primary" id="mobileRequestBtn">
+        &#128221; Book
       </a>
     </div>
   </div>
@@ -857,9 +1635,43 @@
     }
 
     const CAMPUS_DATA = {
+      'General': {
+        name: 'Northridge / Online',
+        badge: 'Spring Semester Open • Northridge, Granada Hills, Porter Ranch & Online',
+        courses: [
+          { val: 'AP Physics (1, 2, or C)', text: 'AP Physics (1, 2, or C)' },
+          { val: 'High School Physics', text: 'High School Physics (Honors / Regular)' },
+          { val: 'CSUN PHYS 100A / 100B', text: 'CSUN PHYS 100A / 100B (Lecture or Lab)' },
+          { val: 'College Physics', text: 'College Physics (Algebra or Calculus-based)' },
+          { val: 'AP Calculus AB / BC', text: 'AP Calculus AB / BC' },
+          { val: 'College Calculus I / II', text: 'College Calculus I / II' },
+          { val: 'Geometry', text: 'Geometry' },
+          { val: 'Algebra 1 / Algebra 2', text: 'Algebra 1 / Algebra 2' },
+          { val: 'Chemistry / AP Chemistry', text: 'Chemistry / AP Chemistry' },
+          { val: 'Other Math or Science Course', text: 'Other Math or Science Course' }
+        ],
+        instructors: []
+      },
+      'HighSchool': {
+        name: 'High School',
+        badge: 'High School Spring Tutoring • Northridge, Granada Hills, Porter Ranch & Online',
+        courses: [
+          { val: 'AP Physics 1', text: 'AP Physics 1' },
+          { val: 'AP Physics 2 / C', text: 'AP Physics 2 / AP Physics C' },
+          { val: 'High School Physics', text: 'High School Physics (Honors / Regular)' },
+          { val: 'AP Calculus AB', text: 'AP Calculus AB' },
+          { val: 'AP Calculus BC', text: 'AP Calculus BC' },
+          { val: 'Geometry', text: 'Geometry' },
+          { val: 'Algebra 1', text: 'Algebra 1' },
+          { val: 'Algebra 2', text: 'Algebra 2' },
+          { val: 'Chemistry / AP Chemistry', text: 'Chemistry / AP Chemistry' },
+          { val: 'Other High School Math/Science', text: 'Other High School Math / Science' }
+        ],
+        instructors: []
+      },
       'CSUN': {
         name: 'CSUN',
-        badge: 'Cal State Northridge • In-Person & Online',
+        badge: 'Cal State Northridge • In-Person & Live Online Whiteboard',
         courses: [
           { val: 'PHYS 100A', text: 'PHYS 100A (Lecture)' },
           { val: 'PHYS 100AL', text: 'PHYS 100AL (Lab)' },
@@ -868,13 +1680,16 @@
           { val: 'PHYS 100BL', text: 'PHYS 100BL (Lab)' },
           { val: 'PHYS 100B + 100BL', text: 'Both PHYS 100B & 100BL' },
           { val: 'PHYS 220A/B', text: 'PHYS 220A / 220B (Calculus-based)' },
+          { val: 'Calculus I / II (MATH 150A/B)', text: 'Calculus I / II (MATH 150A / 150B)' },
+          { val: 'Algebra / Pre-Calculus', text: 'Algebra / Pre-Calculus' },
+          { val: 'General Chemistry (CHEM 100/101)', text: 'General Chemistry (CHEM 100 / 101)' },
           { val: 'Other CSUN Course', text: 'Other CSUN Course' }
         ],
         instructors: ['Gao Li', 'Greens Damaston', 'Collins', 'Sethi', 'Sayre', 'Cadavid']
       },
       'Pierce': {
         name: 'Pierce College',
-        badge: 'Pierce College • Online & SFV In-Person',
+        badge: 'Pierce College • Online & Northridge/SFV In-Person',
         courses: [
           { val: 'PHYS 6', text: 'PHYS 6 (General Physics I - Algebra)' },
           { val: 'PHYS 7', text: 'PHYS 7 (General Physics II - Algebra)' },
@@ -887,7 +1702,7 @@
       },
       'LAVC': {
         name: 'LA Valley College',
-        badge: 'LA Valley College • Online & SFV In-Person',
+        badge: 'LA Valley College • Online & Northridge/SFV In-Person',
         courses: [
           { val: 'PHYS 6', text: 'PHYS 6 (General Physics I - Algebra)' },
           { val: 'PHYS 7', text: 'PHYS 7 (General Physics II - Algebra)' },
@@ -898,7 +1713,7 @@
       },
       'LAMC': {
         name: 'LA Mission College',
-        badge: 'LA Mission College • Online & SFV In-Person',
+        badge: 'LA Mission College • Online & Northridge/SFV In-Person',
         courses: [
           { val: 'PHYS 6', text: 'PHYS 6 (General Physics I - Algebra)' },
           { val: 'PHYS 7', text: 'PHYS 7 (General Physics II - Algebra)' },
@@ -941,14 +1756,17 @@
         instructors: ['Harper', 'Miller']
       },
       'Other': {
-        name: 'Other College / University',
-        badge: 'Valley & LA Colleges • In-Person & Online',
+        name: 'Other College / High School',
+        badge: 'Valley & LA Schools • In-Person & Online',
         courses: [
+          { val: 'High School AP Physics', text: 'AP Physics (1, 2, or C)' },
           { val: 'General Physics I (Algebra)', text: 'General Physics I (Algebra/Trig-based)' },
           { val: 'General Physics II (Algebra)', text: 'General Physics II (Algebra/Trig-based)' },
           { val: 'University Physics (Calculus)', text: 'University Physics (Calculus-based)' },
-          { val: 'High School AP Physics', text: 'AP Physics (1, 2, or C)' },
-          { val: 'Other Science/Math', text: 'Other Science/Math Course' }
+          { val: 'Calculus (AP AB/BC or College)', text: 'Calculus (AP AB/BC or College)' },
+          { val: 'Geometry / Algebra 1 & 2', text: 'Geometry / Algebra 1 & 2' },
+          { val: 'Chemistry / AP Chemistry', text: 'Chemistry / AP Chemistry' },
+          { val: 'Other Science/Math', text: 'Other Science / Math Course' }
         ],
         instructors: []
       }
@@ -985,14 +1803,14 @@
     const instructorList = document.getElementById('instructorList');
     const professorInput = document.getElementById('professor');
 
-    function updateCampus(campusKey) {
+    function updateCampus(campusKey, shouldUpdateBadge) {
       const data = CAMPUS_DATA[campusKey] || CAMPUS_DATA['Other'];
-      if (campusBadge) {
+      if (shouldUpdateBadge && campusBadge) {
         campusBadge.textContent = data.badge;
       }
 
       // Populate courses
-      courseSelect.innerHTML = '<option value="" disabled selected>Select Course...</option>';
+      courseSelect.innerHTML = '<option value="" disabled selected>Select Subject or Course...</option>';
       data.courses.forEach(c => {
         const opt = document.createElement('option');
         opt.value = c.val;
@@ -1010,19 +1828,22 @@
       if (data.instructors.length > 0) {
         professorInput.placeholder = 'e.g. ' + data.instructors.slice(0, 3).join(', ');
       } else {
-        professorInput.placeholder = 'Instructor / Professor Name';
+        professorInput.placeholder = 'e.g. Teacher or Professor Name';
       }
     }
 
     campusSelect.addEventListener('change', function (e) {
-      updateCampus(e.target.value);
+      updateCampus(e.target.value, true);
     });
 
-    // Detect URL parameter (e.g. ?school=pierce, ?school=ucla, ?school=lavc, ?school=coc)
+    // Detect URL parameter (e.g. ?school=csun, ?school=pierce, ?school=ucla, ?school=hs)
+    let hasSchoolParam = false;
     try {
       const params = new URLSearchParams(window.location.search);
       const schoolParam = (params.get('school') || params.get('campus') || '').toLowerCase();
       const schoolMap = {
+        'hs': 'HighSchool',
+        'highschool': 'HighSchool',
         'csun': 'CSUN',
         'pierce': 'Pierce',
         'lavc': 'LAVC',
@@ -1036,11 +1857,12 @@
       };
       if (schoolParam && schoolMap[schoolParam]) {
         campusSelect.value = schoolMap[schoolParam];
+        hasSchoolParam = true;
       }
     } catch (err) {}
 
-    // Initialize campus dropdown options
-    updateCampus(campusSelect.value);
+    // Initialize campus dropdown options; only overwrite default hero badge if a URL param was supplied
+    updateCampus(campusSelect.value, hasSchoolParam);
 
     const intakeForm = document.getElementById('tutoringIntakeForm');
     const submitBtn = document.getElementById('submitBtn');
@@ -1088,7 +1910,7 @@
       const formData = new FormData(intakeForm);
       const actionUrl = intakeForm.getAttribute('action');
 
-      // Check if endpoint is configured (Formspree or Google Apps Script)
+      // Check if endpoint is configured (FormSubmit or Google Apps Script)
       const hasConfiguredEndpoint = actionUrl && !actionUrl.includes('YOUR_FORM_ID') && !actionUrl.includes('YOUR_SCRIPT_ID');
       const isGoogleScript = actionUrl && actionUrl.includes('script.google.com');
 
@@ -1137,38 +1959,36 @@
       setTimeout(() => {
         submitBtn.disabled = false;
         btnSpinner.style.display = 'none';
-        btnText.textContent = 'Request Tutoring Session →';
+        btnText.textContent = 'Request Tutoring Session \u2192';
 
         intakeForm.style.display = 'none';
 
-        const safeName = escapeHtml(name || 'Student');
+        const safeName = escapeHtml(name || 'there');
         const safePhone = escapeHtml(phone);
         const safeEmail = escapeHtml(email);
-        const safeCampus = escapeHtml(campusName);
         const safeCourse = escapeHtml(course);
-        const safeFormat = escapeHtml(format);
 
         if (phone && email) {
-          successMessageText.innerHTML = `Thanks, <strong style="color: #0f172a;">${safeName}</strong>! Keith will reach out shortly via text at <strong style="color: #0f172a;">${safePhone}</strong> or email at <strong style="color: #0f172a;">${safeEmail}</strong> to coordinate your ${safeFormat} session for ${safeCampus} (${safeCourse}).`;
+          successMessageText.innerHTML = `Thanks, <strong style="color: var(--navy);">${safeName}</strong>! I'll follow up shortly at <strong style="color: var(--navy);">${safePhone}</strong> or <strong style="color: var(--navy);">${safeEmail}</strong> to confirm details for <strong style="color: var(--navy);">${safeCourse}</strong>, your student's goals, and whether you prefer an online whiteboard session or an in-person meetup near Northridge/CSUN.`;
         } else if (phone) {
-          successMessageText.innerHTML = `Thanks, <strong style="color: #0f172a;">${safeName}</strong>! Keith will text you shortly at <strong style="color: #0f172a;">${safePhone}</strong> to coordinate your ${safeFormat} session for ${safeCampus} (${safeCourse}).`;
+          successMessageText.innerHTML = `Thanks, <strong style="color: var(--navy);">${safeName}</strong>! I'll text you shortly at <strong style="color: var(--navy);">${safePhone}</strong> to confirm details for <strong style="color: var(--navy);">${safeCourse}</strong>, your student's goals, and whether you prefer an online whiteboard session or an in-person meetup near Northridge/CSUN.`;
         } else {
-          successMessageText.innerHTML = `Thanks, <strong style="color: #0f172a;">${safeName}</strong>! Keith will email you shortly at <strong style="color: #0f172a;">${safeEmail}</strong> to coordinate your ${safeFormat} session for ${safeCampus} (${safeCourse}).`;
+          successMessageText.innerHTML = `Thanks, <strong style="color: var(--navy);">${safeName}</strong>! I'll email you shortly at <strong style="color: var(--navy);">${safeEmail}</strong> to confirm details for <strong style="color: var(--navy);">${safeCourse}</strong>, your student's goals, and whether you prefer an online whiteboard session or an in-person meetup near Northridge/CSUN.`;
         }
-        
+
         // Build cross-platform pre-filled SMS URL
         const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent);
         const delimiter = isIOS ? '&' : '?';
-        const smsMsg = `Hi Keith, this is ${name || 'a student'}. I just submitted an intake form for ${campusName} ${course} tutoring (${format}).`;
+        const smsMsg = `Hi Keith, this is ${name || 'a student/parent'}. I just submitted an intake form for ${campusName} ${course} tutoring (${format}).`;
         const smsUrl = `sms:2135328781${delimiter}body=${encodeURIComponent(smsMsg)}`;
-        
+
         directTextLink.href = smsUrl;
 
         // Build dynamic pre-filled Email link for desktop/email clients
         const directEmailLink = document.getElementById('directEmailLink');
         if (directEmailLink) {
-          const emailSubject = encodeURIComponent(`Physics Tutoring Request: ${name || 'Student'} (${campusName} ${course})`);
-          const emailBody = encodeURIComponent(`Hi Keith,\n\nI just submitted an intake form on JarHeadTutor.com:\n\nStudent: ${name}\nPhone: ${phone}\nEmail: ${email}\nCampus: ${campusName}\nCourse: ${course}\nFormat: ${format}\nProfessor: ${professor}\nFocus: ${focus}\nNotes: ${notes}\n`);
+          const emailSubject = encodeURIComponent(`Tutoring Request: ${name || 'Student'} (${campusName} - ${course})`);
+          const emailBody = encodeURIComponent(`Hi Keith,\n\nI just submitted an intake form on JarHeadTutor.com:\n\nStudent/Parent: ${name}\nPhone: ${phone}\nEmail: ${email}\nSchool/Campus: ${campusName}\nSubject/Course: ${course}\nFormat: ${format}\nTeacher/Professor: ${professor}\nFocus: ${focus}\nNotes: ${notes}\n`);
           directEmailLink.href = `mailto:keith.tibbitts@gmail.com?subject=${emailSubject}&body=${emailBody}`;
         }
 
@@ -1187,11 +2007,12 @@
 
     resetBtn.addEventListener('click', function () {
       intakeForm.reset();
+      updateCampus(campusSelect.value, hasSchoolParam);
       contactError.style.display = 'none';
       phoneInput.classList.remove('input-error');
       emailInput.classList.remove('input-error');
       successCard.style.display = 'none';
-      intakeForm.style.display = 'block';
+      intakeForm.style.display = 'flex';
     });
 
     // Mobile action bar smooth scroll
@@ -1199,8 +2020,11 @@
     if (mobileRequestBtn) {
       mobileRequestBtn.addEventListener('click', function (e) {
         e.preventDefault();
-        intakeForm.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        document.getElementById('name').focus();
+        const section = document.getElementById('intake-section') || intakeForm;
+        section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        setTimeout(() => {
+          document.getElementById('name').focus();
+        }, 300);
       });
     }
 
@@ -1228,12 +2052,12 @@
 
     // On desktop browsers where sms: links might not trigger an SMS client, copy number as clipboard fallback
     document.querySelectorAll('a[href^="sms:"]').forEach(link => {
-      link.addEventListener('click', function (e) {
+      link.addEventListener('click', function () {
         const isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
         if (!isMobile) {
           if (navigator.clipboard && navigator.clipboard.writeText) {
             navigator.clipboard.writeText('213-532-8781').then(() => {
-              showToast('📱 Copied (213) 532-8781 to clipboard!');
+              showToast('Copied (213) 532-8781 to clipboard!');
             }).catch(() => {});
           }
         }

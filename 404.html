@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found | JarHead Tutor</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#14233C" />
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <style>
+    :root {
+      --navy: #14233C;
+      --navy-deep: #0D182B;
+      --gold: #D49A2A;
+      --gold-hover: #B8821D;
+      --bg-paper: #F7F5F0;
+      --grid-line: rgba(20, 35, 60, 0.055);
+      --border: #DCE3EC;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg-paper);
+      background-image:
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+      background-size: 28px 28px;
+      color: #334155;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px;
+    }
+    .card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--gold);
+      border-radius: 16px;
+      max-width: 480px;
+      width: 100%;
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: 0 16px 32px rgba(20, 35, 60, 0.1);
+    }
+    .logo {
+      width: 68px;
+      height: 68px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      padding: 4px;
+      margin: 0 auto 16px;
+      display: block;
+      object-fit: contain;
+      background: #FFFFFF;
+    }
+    h1 {
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 0.96rem;
+      line-height: 1.55;
+      color: #475569;
+      margin-bottom: 24px;
+    }
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 20px;
+      border-radius: 10px;
+      font-size: 0.96rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background-color 0.15s ease;
+    }
+    .btn-navy {
+      background: var(--navy);
+      color: #FFFFFF;
+    }
+    .btn-navy:hover { background: var(--navy-deep); }
+    .btn-gold {
+      background: var(--gold);
+      color: var(--navy-deep);
+    }
+    .btn-gold:hover { background: var(--gold-hover); color: #FFFFFF; }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <img src="/Math_Physics_Logo.webp" alt="JarHead Tutor emblem" width="68" height="68" class="logo" />
+    <h1>Looking for Tutoring?</h1>
+    <p>That link doesn't exist, but you're in the right place for Physics, Calculus, Math &amp; Chemistry tutoring in Northridge, CSUN, and live online.</p>
+    <div class="actions">
+      <a href="/" class="btn btn-navy">Go to JarHeadTutor.com &rarr;</a>
+      <a href="sms:3233644408?body=Hi%20Keith%2C%20I'm%20looking%20for%20tutoring%20help." class="btn btn-gold">Text Keith at (323) 364-4408</a>
+    </div>
+  </main>
+</body>
+</html>

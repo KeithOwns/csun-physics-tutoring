@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /flyer.html
+Disallow: /flyer-highschool.html
 Disallow: /CSUN_PHYS_100_Tutoring_Flyer_Keith-v3.pdf
 Disallow: /CSUN_PHYS_100_Tutoring_Flyer_Keith-v4.pdf
 Disallow: /CSUN_PHYS_100_Tutoring_Flyer_Keith-v5.pdf

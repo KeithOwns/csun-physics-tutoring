@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ## [Unreleased]
 
 ### Added
+- Added universal PNG/JPEG social & browser icon assets (`favicon.png`, `apple-touch-icon.png`, `og-banner.jpg`), branded Navy & Gold `404.html` fallback page, and `noindex` directives on printable flyer HTML templates so search engines only index `jarheadtutor.com/`.
 - Added local SEO foundations to `index.html` (`canonical` link, `og:image:width`/`height`/`alt`, JSON-LD `EducationalOrganization` + `FAQPage` structured data), native FormSubmit `_honey` anti-spam field, mobile `autocomplete` attributes, plus `robots.txt` and `sitemap.xml`.
 - Created `MORNING_LAUNCH_KIT.md` in `G:\My Drive\Tutoring\Business\` with copy-paste Nextdoor Business Page & Spring post copy, SMS lead/review templates, Google Business Profile setup block, and print/post checklist.
 - Refreshed printable flyers to the Navy & Gold brand (`Math_Physics_Logo.webp`, `(323) 364-4408`) and compiled print-ready 8.5" x 11" PDFs for CSUN (`flyer.html` / `CSUN_PHYS_100_Tutoring_Flyer_Keith-v8.pdf`, QR to `?school=csun`) and Northridge/Granada Hills/Porter Ranch High School (`flyer-highschool.html` / `Northridge_HighSchool_Tutoring_Flyer-v2.pdf`, QR to `?school=hs`).

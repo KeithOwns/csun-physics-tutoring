@@ -14,16 +14,107 @@
   <link rel="icon" type="image/webp" href="./Math_Physics_Logo.webp" />
   <link rel="apple-touch-icon" href="./Math_Physics_Logo.webp" />
 
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://jarheadtutor.com/" />
+
   <!-- OpenGraph & Social Share Cards -->
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="JarHead Tutor" />
   <meta property="og:url" content="https://jarheadtutor.com/" />
   <meta property="og:title" content="JarHead Tutor | Physics, Calculus, Math &amp; Chemistry Tutoring" />
   <meta property="og:description" content="Spring Semester tutoring in Northridge, Granada Hills, Porter Ranch, CSUN, and live online whiteboard sessions. B.S. in Physics, CA high school teaching experience, and U.S. Marine Corps veteran." />
   <meta property="og:image" content="https://jarheadtutor.com/Math_Physics_Banner.webp" />
+  <meta property="og:image:width" content="1344" />
+  <meta property="og:image:height" content="756" />
+  <meta property="og:image:alt" content="JarHead Tutor navy and gold emblem over engineering graph paper with a brass drafting compass" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="JarHead Tutor | Physics, Calculus, Math &amp; Chemistry Tutoring" />
   <meta name="twitter:description" content="Spring Semester tutoring for high school and CSUN/college students in Northridge, Granada Hills, Porter Ranch, and live online via interactive whiteboard." />
   <meta name="twitter:image" content="https://jarheadtutor.com/Math_Physics_Banner.webp" />
+
+  <!-- Local SEO & FAQ Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "EducationalOrganization",
+          "@id": "https://jarheadtutor.com/#organization",
+          "name": "JarHead Tutor",
+          "url": "https://jarheadtutor.com/",
+          "logo": "https://jarheadtutor.com/Math_Physics_Logo.webp",
+          "image": "https://jarheadtutor.com/Math_Physics_Banner.webp",
+          "description": "1-on-1 and small-group Physics (AP and College), Calculus (AP AB/BC and College), Geometry, Algebra 1 and 2, and Chemistry tutoring in Northridge, Granada Hills, Porter Ranch, CSUN, and live online via interactive whiteboard.",
+          "telephone": "+1-323-364-4408",
+          "email": "ktibbitts@duck.com",
+          "founder": {
+            "@type": "Person",
+            "name": "Keith Tibbitts",
+            "image": "https://jarheadtutor.com/keith_profile.jpg"
+          },
+          "areaServed": [
+            { "@type": "City", "name": "Northridge" },
+            { "@type": "City", "name": "Granada Hills" },
+            { "@type": "City", "name": "Porter Ranch" },
+            { "@type": "City", "name": "Los Angeles" },
+            { "@type": "AdministrativeArea", "name": "San Fernando Valley" },
+            "Online"
+          ],
+          "knowsAbout": [
+            "AP Physics",
+            "College Physics",
+            "CSUN PHYS 100A",
+            "CSUN PHYS 100B",
+            "AP Calculus AB",
+            "AP Calculus BC",
+            "Geometry",
+            "Algebra 1",
+            "Algebra 2",
+            "Chemistry",
+            "AP Chemistry"
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://jarheadtutor.com/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How does the live online whiteboard work?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We meet over Zoom or a shared interactive whiteboard where we write equations, sketch free-body diagrams, and work through homework or WebAssign problems together in real time. At the end of the session, students can keep saved notes or screenshots to review before quizzes and exams."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where do in-person Northridge and CSUN sessions meet?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "In-person sessions meet at convenient public spots around Northridge, Granada Hills, Porter Ranch, and CSUN, including the Northridge Branch Library, the CSUN campus (such as the University Student Union or library), or nearby quiet study spots."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are your rates, and how does the first-session guarantee work?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "I offer both 1-on-1 coaching and discounted 2-3 student study group sessions. Every new student is covered by a 100% first-session clarity guarantee: if our first session does not bring immediate clarity to your coursework, you owe nothing. Text (323) 364-4408 or submit the intake form with your subject and schedule for current 1-on-1 and group rates."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you help with AP exam prep, WebAssign homework, and lab concepts?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We can focus on upcoming midterms, finals, and AP free-response (FRQ) practice, walk through WebAssign or online homework portals step by step, clarify physics and chemistry lab concepts, or set up a steady weekly routine to stay ahead all Spring Semester."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
 
   <!-- Modern Typography (Async / Non-render-blocking for instant paint) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1515,10 +1606,11 @@
             <input type="hidden" name="_subject" value="New Tutoring Lead - JarHeadTutor.com" />
             <input type="hidden" name="_captcha" value="false" />
             <input type="hidden" name="_template" value="table" />
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
 
             <div class="form-group">
               <label for="name">Your Name *</label>
-              <input type="text" id="name" name="name" placeholder="First &amp; Last Name" required />
+              <input type="text" id="name" name="name" placeholder="First &amp; Last Name" autocomplete="name" required />
             </div>
 
             <div class="form-group" id="contactGroup">
@@ -1529,11 +1621,11 @@
               <div class="row">
                 <div class="form-group">
                   <label for="phone" class="sub-label">Phone / Cell (for quick text)</label>
-                  <input type="tel" id="phone" name="phone" placeholder="(818) 555-0123" />
+                  <input type="tel" id="phone" name="phone" placeholder="(818) 555-0123" autocomplete="tel" />
                 </div>
                 <div class="form-group">
                   <label for="email" class="sub-label">Email</label>
-                  <input type="email" id="email" name="email" placeholder="you@example.com" />
+                  <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" />
                 </div>
               </div>
               <div id="contactError" class="contact-error">Please provide either a phone number or an email address so Keith can reach you.</div>

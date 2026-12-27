@@ -1,18 +1,23 @@
-# CSUN & Multi-Campus Physics Tutoring System (JarHeadTutor.com)
+# JarHead Tutor (`jarheadtutor.com`) — Northridge, CSUN & Online STEM Tutoring
 
-Digital landing page, lead capture infrastructure, and printable campaign collateral for in-person and online physics & STEM tutoring across California State University, Northridge (CSUN), Pierce College, LA Valley College, UCLA, and Greater Los Angeles.
+Production landing page, lead capture infrastructure, and printable campaign collateral for in-person and live online tutoring in Physics (AP & College), Calculus (AP AB/BC & College), Geometry, Algebra 1 & 2, and Chemistry across Northridge, Granada Hills, Porter Ranch, CSUN, Pierce College, LAVC, COC, UCLA, and online.
 
-Live URL: **[jarheadtutor.com](https://jarheadtutor.com)**  
-GitHub Pages: `https://keithowns.github.io/csun-physics-tutoring/`
+- **Live URL:** [jarheadtutor.com](https://jarheadtutor.com/)
+- **GitHub Pages:** `https://keithowns.github.io/csun-physics-tutoring/`
+- **Canonical Local Git Repo:** `C:\Dev\csun-physics-tutoring`
 
 ---
 
-## Architecture & Privacy Model
+## Architecture & Contact Channels
 
-To insulate personal contact information from public exposure, email addresses (`keithowen@protonmail.com`) are removed from all flyers and public web assets. Students connect with Keith through:
-1. **The Digital Intake Webpage**: Captures student name, phone number, campus email, course selection, professor, and target focus areas. Powered by FormSubmit for direct email delivery and Google Sheets via Google Apps Script webhooks.
-2. **Direct Call / Text**: Urgently connects via `(213) 532-8781` with automatic SMS formatting on iOS and Android.
-3. **Multi-Campus Query Parameters**: Automatically adapts branding and course suggestions by URL query (e.g. `?school=csun`, `?school=pierce`, `?school=ucla`, `?school=lavc`).
+Students and parents connect with Keith through:
+1. **Digital Intake Form (Top of Page):** Captures student/parent name, phone and/or email, school/level, subject/course, teacher/professor, preferred session format (Flexible, Online Zoom Whiteboard, or In-Person), focus area, and notes. Includes FormSubmit `_honey` bot protection, mobile autofill, `localStorage` submission backup, and online/in-person confirmation copy.
+2. **Direct Call / Text:** `(323) 364-4408` with automatic cross-platform iOS/Android `sms:` formatting and desktop clipboard fallback.
+3. **Public Email Alias:** `ktibbitts@duck.com` (insulates personal Gmail from public page display).
+4. **Multi-Campus & High School Query Parameters:** Automatically adapts the hero availability badge, course list, and instructor suggestions via URL query strings:
+   - `?school=hs` (Northridge / Granada Hills / Porter Ranch High School)
+   - `?school=csun` (Cal State Northridge)
+   - `?school=pierce`, `?school=lavc`, `?school=lamc`, `?school=coc`, `?school=ucla`, `?school=moorpark`
 
 ---
 
@@ -20,26 +25,24 @@ To insulate personal contact information from public exposure, email addresses (
 
 | File / Folder | Purpose |
 | :--- | :--- |
-| `index.html` | Production landing page with responsive intake form, multi-campus detection, atom SVG favicon, anti-spam honeypot, and modal confirmation. |
-| `flyer.html` | High-contrast, printable 8.5" &times; 11" campus flyer with 8 vertical tear-off tabs and dynamic QR code linking to `jarheadtutor.com`. |
-| `CSUN_PHYS_100_Tutoring_Flyer_Keith-v7.pdf` | Current print-ready 8.5" &times; 11" compiled PDF flyer v7. |
-| `WYZANT_TUTORING_OPERATIONS_SEP_2026.md` | Comprehensive Wyzant tutoring operations guide (20 active pitch templates, subject config, ASVAB veteran qualification, and IB Chemistry reference). |
-| `docs/Tutoring_Biz_Progress_Sep_2026.pdf` | Raw strategy session archive from Gemini ("CSUN Student Tutoring Strategy"). |
-| `google-apps-script.js` | Webhook code for logging student leads directly to Google Sheets and sending instant email notifications. |
-| `SETUP_LEADS_WEBHOOK.md` | Deployment guide for Google Apps Script sheet integration. |
-| `DNS_SETUP.md` | Dual-stack DNS configuration for `jarheadtutor.com` (IPv4 `A` records and IPv6 `AAAA` records). |
-| `CNAME` | Custom apex domain configuration for GitHub Pages (`jarheadtutor.com`). |
-| `HISTORY.md` | Project changelog following Keep a Changelog standard. |
+| `index.html` | Production Navy & Gold landing page with top intake form, Subjects, equal-weight Online/In-Person Session Options, Credentials, 4-question FAQ accordion, Meet Keith bio card, JSON-LD local SEO schema, and mobile sticky action bar. |
+| `Math_Physics_Logo.webp` | Primary square navy-and-gold emblem (header, footer, favicon, touch icon, printable flyers). |
+| `Math_Physics_Banner.webp` | 16:9 framed hero banner and OpenGraph/Twitter social share image. |
+| `keith_profile.jpg` | Web-optimized `600x798` portrait for the Meet Your Tutor bio section. |
+| `flyer.html` & `CSUN_PHYS_100_Tutoring_Flyer_Keith-v8.pdf` | Current Navy & Gold printable 8.5" x 11" CSUN campus flyer with 8 vertical tear-off tabs and QR code pointing to `jarheadtutor.com/?school=csun`. |
+| `flyer-highschool.html` & `Northridge_HighSchool_Tutoring_Flyer-v2.pdf` | Current Navy & Gold printable 8.5" x 11" High School flyer (Northridge, Granada Hills, Porter Ranch) with 8 tear-off tabs and QR code pointing to `jarheadtutor.com/?school=hs`. |
+| `robots.txt` & `sitemap.xml` | Search engine crawl guidance and canonical sitemap for `https://jarheadtutor.com/`. |
+| `WYZANT_TUTORING_OPERATIONS_SEP_2026.md` | Wyzant tutoring operations guide (20 pitch templates, top-subject config, ASVAB veteran qualification, IB Chemistry organic reference). |
+| `google-apps-script.js` & `SETUP_LEADS_WEBHOOK.md` | Optional Google Apps Script webhook for logging leads to Google Sheets. |
+| `DNS_SETUP.md` & `CNAME` | Dual-stack IPv4/IPv6 DNS setup and custom apex domain (`jarheadtutor.com`) for GitHub Pages. |
+| `HISTORY.md` | Project changelog following Keep a Changelog format. |
 
 ---
 
-## Printing the Flyer
+## Printing the Flyers
 
-1. Open `flyer.html` in Chrome, Edge, or Firefox (or print `CSUN_PHYS_100_Tutoring_Flyer_Keith-v7.pdf` directly).
-2. Press `Ctrl + P` (Print).
-3. Set **Destination** to "Save as PDF" or select your printer.
-4. Verify:
-   - **Paper size**: Letter (8.5" &times; 11")
-   - **Margins**: Default or None
-   - **Headers and footers**: Unchecked
-5. Cut the vertical lines along the bottom tear-off tabs and post across Live Oak Hall, Eucalyptus Hall, and Noski Auditorium bulletin boards.
+Print directly from the compiled 1-page Letter PDFs (no browser print tweaking needed):
+- **CSUN Campus Boards** (Live Oak Hall, Eucalyptus Hall, Noski Auditorium, USU): `CSUN_PHYS_100_Tutoring_Flyer_Keith-v8.pdf`
+- **High School / Community Boards** (Northridge Branch Library, Granada Hills & Porter Ranch coffee shops): `Northridge_HighSchool_Tutoring_Flyer-v2.pdf`
+
+Settings: Letter (`8.5" x 11"`), Scale `100%`, single-sided. Slit along the vertical dashed lines at the bottom for tear-off tabs.

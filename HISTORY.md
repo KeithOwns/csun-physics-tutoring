@@ -7,8 +7,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ## [Unreleased]
 
 ### Added
+- Added local SEO foundations to `index.html` (`canonical` link, `og:image:width`/`height`/`alt`, JSON-LD `EducationalOrganization` + `FAQPage` structured data), native FormSubmit `_honey` anti-spam field, mobile `autocomplete` attributes, plus `robots.txt` and `sitemap.xml`.
+- Created `MORNING_LAUNCH_KIT.md` in `G:\My Drive\Tutoring\Business\` with copy-paste Nextdoor Business Page & Spring post copy, SMS lead/review templates, Google Business Profile setup block, and print/post checklist.
 - Refreshed printable flyers to the Navy & Gold brand (`Math_Physics_Logo.webp`, `(323) 364-4408`) and compiled print-ready 8.5" x 11" PDFs for CSUN (`flyer.html` / `CSUN_PHYS_100_Tutoring_Flyer_Keith-v8.pdf`, QR to `?school=csun`) and Northridge/Granada Hills/Porter Ranch High School (`flyer-highschool.html` / `Northridge_HighSchool_Tutoring_Flyer-v2.pdf`, QR to `?school=hs`).
-- Added a "Meet Your Tutor" bio card featuring an optimized portrait (`keith_profile.jpg`) and verified credentials alongside a 4-question accessible FAQ accordion (`<details>`/`<summary>`) directly above the intake form.
+- Added a "Meet Your Tutor" bio card featuring an optimized portrait (`keith_profile.jpg`) and verified credentials alongside a 4-question accessible FAQ accordion (`<details>`/`<summary>`).
+
+### Changed
+- Reordered `index.html` layout to place the New Student Intake Form right beneath the hero banner for immediate conversion and moved the Meet Your Tutor section (`Keith Tibbitts`) to the bottom above the footer.
+- Updated all public phone links and flyer contact tabs to `(323) 364-4408` and public email links/footer to `ktibbitts@duck.com` (keeping verified FormSubmit delivery intact).
+- Updated `README.md` to match the current Navy & Gold brand, `C:\Dev\csun-physics-tutoring` repo, v8/v2 flyers, and updated contact channels.
 - Applied the JarHead Tutor navy-and-gold visual brand refresh to `index.html` using `Math_Physics_Logo.webp` (header, footer, favicon, and touch icon) and `Math_Physics_Banner.webp` (clean framed hero banner and OpenGraph/Twitter image) over a subtle off-white graph-paper background.
 - Added dedicated **Subjects Taught** (Physics/AP Physics, Calculus AB/BC, Geometry & Algebra 1/2, Chemistry), equal-weight **Session Options** (Online Live Whiteboard vs. In-Person Northridge/CSUN), and **Credentials & Trust Signals** sections (B.S. in Physics, CA high school teaching experience, U.S. Marine Corps veteran, Northridge/CSUN local neighbor).
 - Created `WYZANT_TUTORING_OPERATIONS_SEP_2026.md` documenting 20 active student outreach pitch templates, Wyzant profile/top-subject optimization, ASVAB Marine veteran qualification copy, and IB Chemistry organic reaction pathways.

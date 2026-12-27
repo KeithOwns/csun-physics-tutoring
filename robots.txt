@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /CSUN_PHYS_100_Tutoring_Flyer_Keith-v3.pdf
+Disallow: /CSUN_PHYS_100_Tutoring_Flyer_Keith-v4.pdf
+Disallow: /CSUN_PHYS_100_Tutoring_Flyer_Keith-v5.pdf
+Disallow: /CSUN_PHYS_100_Tutoring_Flyer_Keith-v6.pdf
+Disallow: /CSUN_PHYS_100_Tutoring_Flyer_Keith-v7.pdf
+
+Sitemap: https://jarheadtutor.com/sitemap.xml

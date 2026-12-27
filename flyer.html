@@ -3,25 +3,35 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CSUN PHYS 100A & 100B Tutoring - Printable Flyer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <title>CSUN Physics, Calculus &amp; Chemistry Tutoring - Printable Flyer (JarHeadTutor.com)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
   <style>
+    :root {
+      --navy: #14233C;
+      --gold: #D49A2A;
+      --gold-soft: #FDF6E7;
+      --paper: #F9F7F2;
+      --border: #CBD5E1;
+    }
+
     @page {
       size: letter portrait;
-      margin: 0.35in 0.45in 0.25in 0.45in;
+      margin: 0.32in 0.42in 0.24in 0.42in;
     }
 
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
     }
 
     body {
       font-family: 'Inter', system-ui, -apple-system, sans-serif;
-      color: #000000;
+      color: var(--navy);
       background: #ffffff;
       width: 100%;
       max-width: 8.5in;
@@ -32,87 +42,121 @@
     .flyer-container {
       display: flex;
       flex-direction: column;
-      height: 10.1in;
+      height: 10.15in;
       justify-content: space-between;
     }
 
     /* Header */
     .header {
-      text-align: center;
-      border-bottom: 4px solid #000000;
-      padding-bottom: 12px;
-      margin-bottom: 16px;
+      display: grid;
+      grid-template-columns: 78px 1fr;
+      align-items: center;
+      gap: 16px;
+      border-top: 5px solid var(--gold);
+      border-bottom: 4px solid var(--navy);
+      padding: 12px 4px 12px 4px;
+      margin-bottom: 14px;
+    }
+
+    .header-logo {
+      width: 78px;
+      height: 78px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      padding: 4px;
+      background: #ffffff;
+      object-fit: contain;
+      display: block;
+    }
+
+    .header-text {
+      text-align: left;
     }
 
     .course-badge {
-      font-size: 1.05rem;
+      display: inline-block;
+      background: var(--gold-soft);
+      border: 1px solid var(--gold);
+      color: #8A5D0B;
+      font-size: 0.78rem;
       font-weight: 800;
-      letter-spacing: 2px;
+      letter-spacing: 1.4px;
       text-transform: uppercase;
-      margin-bottom: 4px;
+      padding: 3px 10px;
+      border-radius: 9999px;
+      margin-bottom: 5px;
     }
 
     .main-title {
-      font-size: 2.85rem;
+      font-size: 2.15rem;
       font-weight: 900;
-      letter-spacing: -1px;
-      line-height: 1.05;
+      letter-spacing: -0.8px;
+      line-height: 1.04;
+      color: var(--navy);
       text-transform: uppercase;
     }
 
     .sub-title {
-      font-size: 1.3rem;
+      font-size: 1.02rem;
       font-weight: 700;
-      margin-top: 6px;
+      color: #334155;
+      margin-top: 4px;
     }
 
     /* Hook Box */
     .hook-box {
-      border-left: 5px solid #000000;
-      border-right: 5px solid #000000;
-      padding: 10px 18px;
+      background: var(--paper);
+      border-left: 5px solid var(--gold);
+      border-right: 5px solid var(--navy);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px;
       text-align: center;
-      margin-bottom: 22px;
+      margin-bottom: 16px;
     }
 
     .hook-p1 {
-      font-size: 1.05rem;
+      font-size: 1rem;
       font-weight: 700;
-      margin-bottom: 4px;
+      color: #334155;
+      margin-bottom: 3px;
     }
 
     .hook-p2 {
-      font-size: 1.15rem;
+      font-size: 1.12rem;
       font-weight: 800;
+      color: var(--navy);
     }
 
     /* Two Columns */
     .columns-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 24px;
-      margin-bottom: 22px;
+      gap: 18px;
+      margin-bottom: 16px;
     }
 
     .col-card {
-      border: 2px solid #000000;
-      border-radius: 4px;
+      border: 2px solid var(--navy);
+      border-radius: 6px;
       overflow: hidden;
+      background: #ffffff;
     }
 
     .col-header {
-      background: #000000;
+      background: var(--navy);
       color: #ffffff;
-      font-size: 1.15rem;
+      border-bottom: 3px solid var(--gold);
+      font-size: 1.02rem;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.5px;
-      padding: 8px 14px;
+      letter-spacing: 0.6px;
+      padding: 8px 12px;
       text-align: center;
     }
 
     .col-content {
-      padding: 14px 16px;
+      padding: 13px 15px;
     }
 
     .col-content ul {
@@ -121,11 +165,12 @@
 
     .col-content li {
       position: relative;
-      padding-left: 20px;
-      font-size: 1.02rem;
+      padding-left: 18px;
+      font-size: 0.94rem;
       font-weight: 600;
-      line-height: 1.45;
-      margin-bottom: 12px;
+      color: #1E293B;
+      line-height: 1.42;
+      margin-bottom: 10px;
     }
 
     .col-content li:last-child {
@@ -133,24 +178,46 @@
     }
 
     .col-content li::before {
-      content: "•";
+      content: "\2713";
       position: absolute;
-      left: 2px;
-      font-size: 1.4rem;
-      line-height: 1;
-      top: -1px;
+      left: 0;
+      color: #B8821D;
+      font-weight: 900;
+      font-size: 0.95rem;
+      top: 0;
     }
 
-    /* Contact Banner - Privacy Insulated */
+    /* Trust Bar */
+    .trust-bar {
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: 6px;
+      padding: 8px 12px;
+      text-align: center;
+      font-size: 0.79rem;
+      font-weight: 700;
+      letter-spacing: 0.1px;
+      margin-bottom: 16px;
+      white-space: nowrap;
+    }
+
+    .trust-bar span {
+      color: var(--gold);
+      margin: 0 6px;
+    }
+
+    /* Contact Banner */
     .contact-banner {
-      border: 3.5px solid #000000;
-      padding: 14px 20px;
+      border: 3px solid var(--navy);
+      border-top: 5px solid var(--gold);
+      border-radius: 8px;
+      padding: 12px 18px;
       display: grid;
       grid-template-columns: 1fr auto 1.15fr auto auto;
       align-items: center;
-      gap: 16px;
-      margin-bottom: 24px;
-      background: #fafafa;
+      gap: 14px;
+      margin-bottom: 16px;
+      background: var(--paper);
     }
 
     .contact-col {
@@ -160,41 +227,36 @@
     }
 
     .contact-tag {
-      font-size: 0.78rem;
+      font-size: 0.74rem;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 1px;
-      color: #333333;
+      color: #8A5D0B;
       margin-bottom: 2px;
     }
 
-    .contact-val-phone {
-      font-size: 1.65rem;
-      font-weight: 900;
-      letter-spacing: -0.3px;
-      line-height: 1.15;
-      white-space: nowrap;
-    }
-
+    .contact-val-phone,
     .contact-val-web {
-      font-size: 1.65rem;
+      font-size: 1.55rem;
       font-weight: 900;
-      letter-spacing: -0.5px;
+      color: var(--navy);
+      letter-spacing: -0.4px;
       line-height: 1.15;
       white-space: nowrap;
     }
 
     .contact-desc {
-      font-size: 0.82rem;
+      font-size: 0.78rem;
       font-weight: 600;
-      color: #555555;
-      margin-top: 3px;
+      color: #475569;
+      margin-top: 2px;
     }
 
     .contact-vsep {
       width: 2px;
-      height: 68px;
-      background: #000000;
+      height: 64px;
+      background: var(--navy);
+      opacity: 0.25;
     }
 
     .qr-container {
@@ -203,10 +265,11 @@
     }
 
     .qr-box {
-      width: 90px;
-      height: 90px;
-      border: 2px solid #000000;
-      padding: 3px;
+      width: 86px;
+      height: 86px;
+      border: 2px solid var(--navy);
+      border-radius: 6px;
+      padding: 4px;
       background: #ffffff;
       display: flex;
       align-items: center;
@@ -220,8 +283,9 @@
     }
 
     .qr-label {
-      font-size: 0.7rem;
+      font-size: 0.68rem;
       font-weight: 800;
+      color: var(--navy);
       text-transform: uppercase;
       margin-top: 3px;
       letter-spacing: 0.5px;
@@ -229,30 +293,29 @@
 
     /* Tear-Off Tabs */
     .tear-off-section {
-      border-top: 2px dashed #000000;
+      border-top: 2px dashed var(--navy);
       padding-top: 6px;
-      position: relative;
     }
 
     .cut-guide {
-      font-size: 0.72rem;
+      font-size: 0.7rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 1px;
       text-align: center;
-      margin-bottom: 6px;
-      color: #333333;
+      margin-bottom: 5px;
+      color: #475569;
     }
 
     .tabs-grid {
       display: grid;
       grid-template-columns: repeat(8, 1fr);
-      height: 1.8in;
-      border-bottom: 1px solid #000000;
+      height: 1.72in;
+      border-bottom: 1.5px solid var(--navy);
     }
 
     .tab-item {
-      border-right: 1.5px dashed #000000;
+      border-right: 1.5px dashed var(--navy);
       padding: 8px 4px;
       display: flex;
       flex-direction: column;
@@ -264,64 +327,63 @@
     }
 
     .tab-item:last-child {
-      border-left: 1.5px dashed #000000;
+      border-left: 1.5px dashed var(--navy);
     }
 
     .tab-title {
-      font-size: 0.95rem;
+      font-size: 0.86rem;
       font-weight: 800;
-      letter-spacing: 0.5px;
+      color: var(--navy);
       white-space: nowrap;
     }
 
     .tab-phone {
-      font-size: 1.05rem;
+      font-size: 1rem;
       font-weight: 900;
-      letter-spacing: 0.5px;
+      color: var(--navy);
       white-space: nowrap;
     }
 
     .tab-url {
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       font-weight: 700;
-      letter-spacing: 0.3px;
+      color: #8A5D0B;
       white-space: nowrap;
       font-family: monospace;
     }
 
-    /* Print Specifics */
     @media print {
       body {
         padding: 0;
         max-width: 100%;
       }
       .flyer-container {
-        height: 10.3in;
+        height: 10.35in;
       }
       .no-print {
         display: none !important;
       }
     }
 
-    /* Web Preview Controls */
     .preview-bar {
-      background: #0f172a;
+      background: var(--navy);
       color: #ffffff;
-      padding: 12px 20px;
+      border-bottom: 3px solid var(--gold);
+      padding: 12px 18px;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 24px;
+      margin-bottom: 20px;
       border-radius: 8px;
     }
 
     .btn-print {
-      background: #d11242;
-      color: #ffffff;
+      background: var(--gold);
+      color: var(--navy);
       border: none;
       padding: 8px 16px;
-      font-size: 0.95rem;
-      font-weight: 700;
+      font-size: 0.92rem;
+      font-weight: 800;
       border-radius: 6px;
       cursor: pointer;
     }
@@ -329,62 +391,64 @@
 </head>
 <body>
 
-  <!-- Screen-only print toolbar -->
   <div class="preview-bar no-print">
     <div>
-      <strong>Printable 8.5" &times; 11" Flyer</strong> (Standard letter format with tear-offs, email removed)
+      <strong>CSUN Printable 8.5" &times; 11" Flyer</strong> (Navy &amp; Gold Brand, QR &rarr; <code>jarheadtutor.com/?school=csun</code>)
     </div>
-    <button class="btn-print" onclick="window.print()">🖨️ Print Flyer (Ctrl+P)</button>
+    <button class="btn-print" onclick="window.print()">Print Flyer (Ctrl+P)</button>
   </div>
 
   <div class="flyer-container">
     <div>
-      <!-- Header -->
       <div class="header">
-        <div class="course-badge">Cal State Northridge • Fall &amp; Spring</div>
-        <div class="main-title">PHYS 100A &amp; 100B TUTORING</div>
-        <div class="sub-title">Calculus-Free, Step-by-Step Physics Coaching</div>
+        <img src="./Math_Physics_Logo.webp" alt="JarHead Tutor emblem" class="header-logo" />
+        <div class="header-text">
+          <div class="course-badge">Cal State Northridge &bull; Spring Semester</div>
+          <div class="main-title">Physics, Calculus &amp; Chem Tutoring</div>
+          <div class="sub-title">PHYS 100A/B &amp; 220A/B &bull; Calculus I &amp; II &bull; General Chemistry</div>
+        </div>
       </div>
 
-      <!-- Hook Box -->
       <div class="hook-box">
-        <div class="hook-p1">Struggling with kinematics, free-body diagrams, vectors, or circuits?</div>
-        <div class="hook-p2">Don't let general physics wreck your science or pre-health GPA.</div>
+        <div class="hook-p1">Struggling with kinematics, free-body diagrams, vectors, circuits, or derivatives?</div>
+        <div class="hook-p2">Turn tough STEM weed-out courses into clear, repeatable steps before midterms hit.</div>
       </div>
 
-      <!-- Two Content Columns -->
       <div class="columns-grid">
         <div class="col-card">
           <div class="col-header">What We Cover</div>
           <div class="col-content">
             <ul>
-              <li>Homework &amp; WebAssign Problem Sets</li>
-              <li>Exam Prep &amp; Practice Test Walkthroughs</li>
-              <li>Breaking Word Problems into Direct Steps</li>
-              <li>Lab Concept Clarity (100AL / 100BL)</li>
+              <li>WebAssign Homework &amp; Problem Sets</li>
+              <li>Midterm, Final &amp; Practice Exam Prep</li>
+              <li>Lecture &amp; Lab Clarity (PHYS 100AL / 100BL)</li>
+              <li>Calculus I/II (MATH 150A/B) &amp; Gen Chem</li>
             </ul>
           </div>
         </div>
 
         <div class="col-card">
-          <div class="col-header">Convenient &amp; Local</div>
+          <div class="col-header">Online or Local CSUN</div>
           <div class="col-content">
             <ul>
-              <li>In-person at CSUN Library or nearby</li>
-              <li>Flexible scheduling around class hours</li>
-              <li>1-on-1 or small study group rates</li>
-              <li>Tailored explicitly for Non-Physics Majors</li>
+              <li>Live Online Whiteboard (Zoom / Wyzant-style)</li>
+              <li>In-Person at CSUN Library, USU, or Northridge</li>
+              <li>1-on-1 Coaching or 2-3 Student Study Groups</li>
+              <li>100% First-Session Clarity Guarantee</li>
             </ul>
           </div>
         </div>
       </div>
 
-      <!-- Contact Banner - Balanced & Prominent -->
+      <div class="trust-bar">
+        B.S. in Physics <span>&bull;</span> CA High School Teaching Experience <span>&bull;</span> U.S. Marine Corps Veteran <span>&bull;</span> Northridge Local
+      </div>
+
       <div class="contact-banner">
         <div class="contact-col">
-          <div class="contact-tag">Call or Text</div>
-          <div class="contact-val-phone">213-532-8781</div>
-          <div class="contact-desc">Direct student line • Fast reply</div>
+          <div class="contact-tag">Call or Text Keith</div>
+          <div class="contact-val-phone">323-364-4408</div>
+          <div class="contact-desc">Fast 15-30 min reply &bull; Urgent exam help</div>
         </div>
 
         <div class="contact-vsep"></div>
@@ -392,65 +456,31 @@
         <div class="contact-col">
           <div class="contact-tag">Request Online</div>
           <div class="contact-val-web">JarHeadTutor.com</div>
-          <div class="contact-desc">Instant intake &amp; problem triage</div>
+          <div class="contact-desc">Online whiteboard or CSUN meetup</div>
         </div>
 
         <div class="contact-vsep"></div>
 
         <div class="qr-container">
           <div class="qr-box">
-            <!-- QR code dynamically points to JarHeadTutor.com -->
-            <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https://jarheadtutor.com/&format=svg" alt="Scan QR Code to Schedule" />
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Fjarheadtutor.com%2F%3Fschool%3Dcsun&format=svg" alt="Scan QR Code to Book CSUN Tutoring" />
           </div>
           <div class="qr-label">Scan to Book</div>
         </div>
       </div>
     </div>
 
-    <!-- Bottom Tear-Off Tabs -->
     <div class="tear-off-section">
-      <div class="cut-guide">✂ - - - - - - - - - - - - - - - TEAR-OFF TABS BELOW - - - - - - - - - - - - - - - ✂</div>
+      <div class="cut-guide">&#9986; - - - - - - - - - - - - - - - TEAR-OFF TABS BELOW - - - - - - - - - - - - - - - &#9986;</div>
       <div class="tabs-grid">
-        <div class="tab-item">
-          <span class="tab-title">PHYS 100A/B Tutor</span>
-          <span class="tab-phone">213-532-8781</span>
-          <span class="tab-url">JarHeadTutor.com</span>
-        </div>
-        <div class="tab-item">
-          <span class="tab-title">PHYS 100A/B Tutor</span>
-          <span class="tab-phone">213-532-8781</span>
-          <span class="tab-url">JarHeadTutor.com</span>
-        </div>
-        <div class="tab-item">
-          <span class="tab-title">PHYS 100A/B Tutor</span>
-          <span class="tab-phone">213-532-8781</span>
-          <span class="tab-url">JarHeadTutor.com</span>
-        </div>
-        <div class="tab-item">
-          <span class="tab-title">PHYS 100A/B Tutor</span>
-          <span class="tab-phone">213-532-8781</span>
-          <span class="tab-url">JarHeadTutor.com</span>
-        </div>
-        <div class="tab-item">
-          <span class="tab-title">PHYS 100A/B Tutor</span>
-          <span class="tab-phone">213-532-8781</span>
-          <span class="tab-url">JarHeadTutor.com</span>
-        </div>
-        <div class="tab-item">
-          <span class="tab-title">PHYS 100A/B Tutor</span>
-          <span class="tab-phone">213-532-8781</span>
-          <span class="tab-url">JarHeadTutor.com</span>
-        </div>
-        <div class="tab-item">
-          <span class="tab-title">PHYS 100A/B Tutor</span>
-          <span class="tab-phone">213-532-8781</span>
-          <span class="tab-url">JarHeadTutor.com</span>
-        </div>
-        <div class="tab-item">
-          <span class="tab-title">PHYS 100A/B Tutor</span>
-          <span class="tab-phone">213-532-8781</span>
-          <span class="tab-url">JarHeadTutor.com</span>
-        </div>
+        <div class="tab-item"><span class="tab-title">CSUN STEM Tutor</span><span class="tab-phone">323-364-4408</span><span class="tab-url">JarHeadTutor.com</span></div>
+        <div class="tab-item"><span class="tab-title">CSUN STEM Tutor</span><span class="tab-phone">323-364-4408</span><span class="tab-url">JarHeadTutor.com</span></div>
+        <div class="tab-item"><span class="tab-title">CSUN STEM Tutor</span><span class="tab-phone">323-364-4408</span><span class="tab-url">JarHeadTutor.com</span></div>
+        <div class="tab-item"><span class="tab-title">CSUN STEM Tutor</span><span class="tab-phone">323-364-4408</span><span class="tab-url">JarHeadTutor.com</span></div>
+        <div class="tab-item"><span class="tab-title">CSUN STEM Tutor</span><span class="tab-phone">323-364-4408</span><span class="tab-url">JarHeadTutor.com</span></div>
+        <div class="tab-item"><span class="tab-title">CSUN STEM Tutor</span><span class="tab-phone">323-364-4408</span><span class="tab-url">JarHeadTutor.com</span></div>
+        <div class="tab-item"><span class="tab-title">CSUN STEM Tutor</span><span class="tab-phone">323-364-4408</span><span class="tab-url">JarHeadTutor.com</span></div>
+        <div class="tab-item"><span class="tab-title">CSUN STEM Tutor</span><span class="tab-phone">323-364-4408</span><span class="tab-url">JarHeadTutor.com</span></div>
       </div>
     </div>
   </div>

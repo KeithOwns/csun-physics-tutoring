@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 ## [Unreleased]
 
 ### Added
+- Refreshed printable flyers to the Navy & Gold brand (`Math_Physics_Logo.webp`, `(323) 364-4408`) and compiled print-ready 8.5" x 11" PDFs for CSUN (`flyer.html` / `CSUN_PHYS_100_Tutoring_Flyer_Keith-v8.pdf`, QR to `?school=csun`) and Northridge/Granada Hills/Porter Ranch High School (`flyer-highschool.html` / `Northridge_HighSchool_Tutoring_Flyer-v2.pdf`, QR to `?school=hs`).
 - Added a "Meet Your Tutor" bio card featuring an optimized portrait (`keith_profile.jpg`) and verified credentials alongside a 4-question accessible FAQ accordion (`<details>`/`<summary>`) directly above the intake form.
 - Applied the JarHead Tutor navy-and-gold visual brand refresh to `index.html` using `Math_Physics_Logo.webp` (header, footer, favicon, and touch icon) and `Math_Physics_Banner.webp` (clean framed hero banner and OpenGraph/Twitter image) over a subtle off-white graph-paper background.
 - Added dedicated **Subjects Taught** (Physics/AP Physics, Calculus AB/BC, Geometry & Algebra 1/2, Chemistry), equal-weight **Session Options** (Online Live Whiteboard vs. In-Person Northridge/CSUN), and **Credentials & Trust Signals** sections (B.S. in Physics, CA high school teaching experience, U.S. Marine Corps veteran, Northridge/CSUN local neighbor).

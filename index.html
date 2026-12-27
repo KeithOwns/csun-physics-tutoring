@@ -168,14 +168,14 @@
     .header-actions {
       display: flex;
       align-items: center;
-      gap: 18px;
+      gap: 14px;
       flex-shrink: 0;
     }
 
     .header-nav {
       display: flex;
       align-items: center;
-      gap: 16px;
+      gap: 13px;
     }
 
     .header-nav a {
@@ -567,6 +567,158 @@
       font-size: 0.84rem;
       color: var(--text-muted);
       line-height: 1.45;
+    }
+
+    /* Meet Keith Bio Card */
+    .meet-keith-card {
+      margin-top: 18px;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 14px;
+      padding: 24px 26px;
+      box-shadow: var(--shadow-sm);
+      display: grid;
+      grid-template-columns: 164px 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .meet-keith-photo {
+      width: 164px;
+      height: 164px;
+      border-radius: 14px;
+      object-fit: cover;
+      object-position: center 16%;
+      border: 3px solid var(--gold-soft);
+      outline: 1.5px solid var(--gold-border);
+      box-shadow: 0 8px 20px rgba(20, 35, 60, 0.14);
+      display: block;
+    }
+
+    .meet-keith-eyebrow {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #8A5D0B;
+      background: var(--gold-soft);
+      border: 1px solid var(--gold-border);
+      padding: 3px 10px;
+      border-radius: 9999px;
+      margin-bottom: 8px;
+    }
+
+    .meet-keith-body h3 {
+      font-size: 1.28rem;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 8px;
+      line-height: 1.2;
+    }
+
+    .meet-keith-body p {
+      font-size: 0.94rem;
+      color: var(--text-body);
+      line-height: 1.6;
+      margin-bottom: 12px;
+    }
+
+    .meet-keith-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .meet-keith-tag {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--navy);
+      background: #F1F5F9;
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 9999px;
+    }
+
+    /* FAQ Accordion */
+    .faq-wrapper {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--card-bg);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .faq-item[open] {
+      border-color: var(--gold);
+      box-shadow: var(--shadow-md);
+    }
+
+    .faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 16px 20px;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      user-select: none;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item summary::after {
+      content: '+';
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--gold-hover);
+      line-height: 1;
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+
+    .faq-item[open] summary::after {
+      content: '\2212';
+      color: var(--navy);
+    }
+
+    .faq-answer {
+      padding: 0 20px 18px;
+      font-size: 0.93rem;
+      color: var(--text-body);
+      line-height: 1.6;
+      border-top: 1px solid rgba(220, 227, 236, 0.7);
+      padding-top: 12px;
+    }
+
+    .faq-answer a {
+      color: var(--navy);
+      font-weight: 700;
+      text-decoration: underline;
+      text-decoration-color: var(--gold);
+      text-underline-offset: 2px;
+    }
+
+    .faq-answer a:hover {
+      color: var(--gold-hover);
     }
 
     /* Intake Form Section */
@@ -1220,6 +1372,34 @@
         grid-template-columns: 1fr;
       }
 
+      .meet-keith-card {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 22px 18px;
+        gap: 16px;
+        border-left: 1px solid var(--border);
+        border-top: 4px solid var(--gold);
+      }
+
+      .meet-keith-photo {
+        width: 132px;
+        height: 132px;
+        margin: 0 auto;
+      }
+
+      .meet-keith-tags {
+        justify-content: center;
+      }
+
+      .faq-item summary {
+        padding: 15px 16px;
+        font-size: 0.94rem;
+      }
+
+      .faq-answer {
+        padding: 12px 16px 16px;
+      }
+
       .card {
         padding: 24px 18px;
       }
@@ -1262,7 +1442,8 @@
         <nav class="header-nav" aria-label="Primary navigation">
           <a href="#subjects">Subjects</a>
           <a href="#session-options">Session Options</a>
-          <a href="#credentials">Credentials</a>
+          <a href="#credentials">About</a>
+          <a href="#faq">FAQ</a>
         </nav>
         <a href="tel:3233644408" class="header-phone">(323) 364-4408</a>
         <a href="#intake-section" class="nav-cta">Book a Session</a>
@@ -1411,6 +1592,69 @@
             <h3>Northridge / CSUN Local Neighbor</h3>
             <p>Right here in the Valley (91325). Fast 15-30 min text replies and a 100% first-session clarity guarantee.</p>
           </article>
+        </div>
+
+        <!-- Meet Keith Bio Card -->
+        <div class="meet-keith-card">
+          <img
+            src="./keith_profile.jpg"
+            alt="Keith Tibbitts, Northridge and CSUN math, physics, and chemistry tutor"
+            width="600"
+            height="798"
+            loading="lazy"
+            decoding="async"
+            class="meet-keith-photo"
+          />
+          <div class="meet-keith-body">
+            <span class="meet-keith-eyebrow">Meet Your Tutor</span>
+            <h3>Hi, I'm Keith Tibbitts</h3>
+            <p>I'm a Northridge neighbor, U.S. Marine Corps veteran, and Physics graduate (B.S. in Applied Physics) with California high school teaching experience. Whether your student is tackling AP Physics, Calculus, Algebra, Geometry, Chemistry, or college PHYS 100A/B at CSUN, my goal is to turn overwhelming coursework into clear, repeatable steps. No ego and no talking down, just patient structure and real confidence before exam day.</p>
+            <div class="meet-keith-tags">
+              <span class="meet-keith-tag">B.S. in Applied Physics</span>
+              <span class="meet-keith-tag">CA High School Teaching</span>
+              <span class="meet-keith-tag">U.S. Marine Corps Veteran</span>
+              <span class="meet-keith-tag">Northridge Local (91325)</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section id="faq" class="faq-wrapper" aria-labelledby="faqHeading">
+        <div class="section-header">
+          <span class="section-eyebrow">Common Questions</span>
+          <h2 id="faqHeading">Frequently Asked Questions</h2>
+          <p>Quick answers on online whiteboards, Northridge/CSUN meetups, rates, and exam prep.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>How does the live online whiteboard work?</summary>
+            <div class="faq-answer">
+              We meet over Zoom or a shared interactive whiteboard where we write equations, sketch free-body diagrams, and work through homework or WebAssign problems together in real time. At the end of the session, students can keep saved notes or screenshots to review before quizzes and exams.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Where do in-person Northridge and CSUN sessions meet?</summary>
+            <div class="faq-answer">
+              In-person sessions meet at convenient public spots around Northridge, Granada Hills, Porter Ranch, and CSUN, including the Northridge Branch Library, the CSUN campus (such as the University Student Union or library), or nearby quiet study spots.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>What are your rates, and how does the first-session guarantee work?</summary>
+            <div class="faq-answer">
+              I offer both 1-on-1 coaching and discounted 2-3 student study group sessions. Every new student is covered by a 100% first-session clarity guarantee: if our first session does not bring immediate clarity to your coursework, you owe nothing. <a href="sms:3233644408?body=Hi%20Keith%2C%20I'm%20interested%20in%20tutoring%20rates%20and%20availability.">Text (323) 364-4408</a> or <a href="#intake-section">submit the form below</a> with your subject and schedule for current 1-on-1 and group rates.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do you help with AP exam prep, WebAssign homework, and lab concepts?</summary>
+            <div class="faq-answer">
+              Yes. We can focus on upcoming midterms, finals, and AP free-response (FRQ) practice, walk through WebAssign or online homework portals step by step, clarify physics and chemistry lab concepts, or set up a steady weekly routine to stay ahead all Spring Semester.
+            </div>
+          </details>
         </div>
       </section>
 
